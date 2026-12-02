@@ -1,0 +1,422 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "hoch"
+    },
+    "category": "csaf_base",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "de-DE",
+    "notes": [
+      {
+        "category": "legal_disclaimer",
+        "text": "Das BSI ist als Anbieter für die eigenen, zur Nutzung bereitgestellten Inhalte nach den allgemeinen Gesetzen verantwortlich. Nutzerinnen und Nutzer sind jedoch dafür verantwortlich, die Verwendung und/oder die Umsetzung der mit den Inhalten bereitgestellten Informationen sorgfältig im Einzelfall zu prüfen."
+      },
+      {
+        "category": "description",
+        "text": "Salt bietet Infrastrukturverwaltung auf der Grundlage eines dynamischen Kommunikationsbusses.",
+        "title": "Produktbeschreibung"
+      },
+      {
+        "category": "summary",
+        "text": "Ein Angreifer kann mehrere Schwachstellen in SaltStack Salt ausnutzen, um Dateien zu manipulieren, um einen Denial of Service Angriff durchzuführen, um Informationen offenzulegen, um Sicherheitsvorkehrungen zu umgehen und um beliebigen Programmcode auszuführen.",
+        "title": "Angriff"
+      },
+      {
+        "category": "general",
+        "text": "- Linux\n- UNIX",
+        "title": "Betroffene Betriebssysteme"
+      }
+    ],
+    "publisher": {
+      "category": "other",
+      "contact_details": "csaf-provider@cert-bund.de",
+      "name": "Bundesamt für Sicherheit in der Informationstechnik",
+      "namespace": "https://www.bsi.bund.de"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "WID-SEC-W-2026-4932 - CSAF Version",
+        "url": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-4932.json"
+      },
+      {
+        "category": "self",
+        "summary": "WID-SEC-2026-4932 - Portal Version",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4932"
+      },
+      {
+        "category": "external",
+        "summary": "Salt security advisory vom 2026-12-01",
+        "url": "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6/"
+      }
+    ],
+    "source_lang": "en-US",
+    "title": "SaltStack Salt: Mehrere Schwachstellen",
+    "tracking": {
+      "current_release_date": "2026-12-01T23:00:00.000+00:00",
+      "generator": {
+        "date": "2026-12-02T11:03:12.280+00:00",
+        "engine": {
+          "name": "BSI-WID",
+          "version": "1.7.0"
+        }
+      },
+      "id": "WID-SEC-W-2026-4932",
+      "initial_release_date": "2026-12-01T23:00:00.000+00:00",
+      "revision_history": [
+        {
+          "date": "2026-12-01T23:00:00.000+00:00",
+          "number": "1",
+          "summary": "Initiale Fassung"
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "LTS <3006.31",
+                "product": {
+                  "name": "SaltStack Salt LTS <3006.31",
+                  "product_id": "T064323"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "LTS 3006.31",
+                "product": {
+                  "name": "SaltStack Salt LTS 3006.31",
+                  "product_id": "T064323-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:saltstack:salt:lts__3006.31"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "STS <3007.18",
+                "product": {
+                  "name": "SaltStack Salt STS <3007.18",
+                  "product_id": "T064324"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "STS 3007.18",
+                "product": {
+                  "name": "SaltStack Salt STS 3007.18",
+                  "product_id": "T064324-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:saltstack:salt:sts__3007.18"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "LTS <3008.6",
+                "product": {
+                  "name": "SaltStack Salt LTS <3008.6",
+                  "product_id": "T064325"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "LTS 3008.6",
+                "product": {
+                  "name": "SaltStack Salt LTS 3008.6",
+                  "product_id": "T064325-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:saltstack:salt:lts__3008.6"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Salt"
+          }
+        ],
+        "category": "vendor",
+        "name": "SaltStack"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-41865",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-41865"
+    },
+    {
+      "cve": "CVE-2026-41866",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-41866"
+    },
+    {
+      "cve": "CVE-2026-41867",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-41867"
+    },
+    {
+      "cve": "CVE-2026-41868",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-41868"
+    },
+    {
+      "cve": "CVE-2026-47796",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47796"
+    },
+    {
+      "cve": "CVE-2026-47797",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47797"
+    },
+    {
+      "cve": "CVE-2026-47798",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47798"
+    },
+    {
+      "cve": "CVE-2026-47799",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47799"
+    },
+    {
+      "cve": "CVE-2026-47804",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47804"
+    },
+    {
+      "cve": "CVE-2026-47805",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47805"
+    },
+    {
+      "cve": "CVE-2026-47806",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47806"
+    },
+    {
+      "cve": "CVE-2026-47808",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47808"
+    },
+    {
+      "cve": "CVE-2026-47810",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47810"
+    },
+    {
+      "cve": "CVE-2026-47811",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47811"
+    },
+    {
+      "cve": "CVE-2026-47815",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47815"
+    },
+    {
+      "cve": "CVE-2026-47817",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47817"
+    },
+    {
+      "cve": "CVE-2026-47820",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47820"
+    },
+    {
+      "cve": "CVE-2026-47824",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47824"
+    },
+    {
+      "cve": "CVE-2026-47854",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47854"
+    },
+    {
+      "cve": "CVE-2026-47855",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-47855"
+    },
+    {
+      "cve": "CVE-2026-59325",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-59325"
+    },
+    {
+      "cve": "CVE-2026-59384",
+      "product_status": {
+        "known_affected": [
+          "T064325",
+          "T064324",
+          "T064323"
+        ]
+      },
+      "release_date": "2026-12-01T23:00:00.000+00:00",
+      "title": "CVE-2026-59384"
+    }
+  ]
+}
