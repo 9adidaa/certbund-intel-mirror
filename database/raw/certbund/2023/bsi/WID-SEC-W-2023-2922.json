@@ -52,21 +52,6 @@
       },
       {
         "category": "external",
-        "summary": "Red Hat Security Advisory RHSA-2024:0408 vom 2024-01-25",
-        "url": "https://access.redhat.com/errata/RHSA-2024:0408"
-      },
-      {
-        "category": "external",
-        "summary": "Red Hat Security Advisory RHSA-2024:1109 vom 2024-03-05",
-        "url": "https://access.redhat.com/errata/RHSA-2024:1109"
-      },
-      {
-        "category": "external",
-        "summary": "Red Hat Security Advisory RHSA-2024:0584 vom 2024-01-30",
-        "url": "https://access.redhat.com/errata/RHSA-2024:0584"
-      },
-      {
-        "category": "external",
         "summary": "RedHat Security Advisory vom 2023-11-14",
         "url": "https://access.redhat.com/errata/RHSA-2023:6919"
       },
@@ -87,6 +72,21 @@
       },
       {
         "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2024:0408 vom 2024-01-25",
+        "url": "https://access.redhat.com/errata/RHSA-2024:0408"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2024:0584 vom 2024-01-30",
+        "url": "https://access.redhat.com/errata/RHSA-2024:0584"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2024:1109 vom 2024-03-05",
+        "url": "https://access.redhat.com/errata/RHSA-2024:1109"
+      },
+      {
+        "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2024:1415 vom 2024-03-19",
         "url": "https://access.redhat.com/errata/RHSA-2024:1415"
       },
@@ -94,17 +94,22 @@
         "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2024:2985 vom 2024-05-22",
         "url": "https://access.redhat.com/errata/RHSA-2024:2985"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9409-1 vom 2026-12-02",
+        "url": "https://ubuntu.com/security/notices/USN-9409-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Red Hat Enterprise Linux: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2024-05-21T22:00:00.000+00:00",
+      "current_release_date": "2026-12-02T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T18:01:39.594+00:00",
+        "date": "2026-12-03T11:48:53.112+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2023-2922",
@@ -144,10 +149,15 @@
           "date": "2024-05-21T22:00:00.000+00:00",
           "number": "7",
           "summary": "Neue Updates von Red Hat aufgenommen"
+        },
+        {
+          "date": "2026-12-02T23:00:00.000+00:00",
+          "number": "8",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -176,11 +186,33 @@
                 }
               },
               {
+                "category": "product_version",
+                "name": "8",
+                "product": {
+                  "name": "Red Hat Enterprise Linux 8",
+                  "product_id": "T031155-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/o:redhat:enterprise_linux:8"
+                  }
+                }
+              },
+              {
                 "category": "product_version_range",
                 "name": "<9",
                 "product": {
                   "name": "Red Hat Enterprise Linux <9",
                   "product_id": "T031156"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "9",
+                "product": {
+                  "name": "Red Hat Enterprise Linux 9",
+                  "product_id": "T031156-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/o:redhat:enterprise_linux:9"
+                  }
                 }
               }
             ],
@@ -190,21 +222,35 @@
         ],
         "category": "vendor",
         "name": "Red Hat"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
   "vulnerabilities": [
     {
       "cve": "CVE-2019-14560",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es besteht eine Schwachstelle in Red Hat Enterprise Linux. Dieser Fehler besteht in der Funktion GetEfiGlobalVariable2() in edk2 aufgrund einer fehlenden Überprüfung der Rückgabewerte, was zu einer Umgehung des \"secure boot\" führt. Ein lokaler Angreifer kann diese Schwachstelle ausnutzen, um Sicherheitsmaßnahmen zu umgehen."
-        }
-      ],
       "product_status": {
         "known_affected": [
-          "67646"
+          "T031156",
+          "67646",
+          "T055947",
+          "T031155"
         ]
       },
       "release_date": "2023-11-14T23:00:00.000+00:00",
@@ -212,15 +258,11 @@
     },
     {
       "cve": "CVE-2023-23931",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es besteht eine Schwachstelle in Red Hat Enterprise Linux. Dieser Fehler besteht in der python-cryptography Komponente, die es erlaubt, unveränderliche Objekte zu verändern, was zu einer Speicherbeschädigung führt. Ein entfernter, anonymer Angreifer kann diese Schwachstelle ausnutzen, um Dateien zu manipulieren."
-        }
-      ],
       "product_status": {
         "known_affected": [
-          "67646"
+          "67646",
+          "T055947",
+          "T031155"
         ]
       },
       "release_date": "2023-11-14T23:00:00.000+00:00",
@@ -228,15 +270,12 @@
     },
     {
       "cve": "CVE-2023-27371",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es besteht eine Schwachstelle in Red Hat Enterprise Linux. Dieser Fehler besteht in GNU libmicrohttpd aufgrund von unsachgemäßem Parsing einer multipart/form-data Boundary, die es erlaubt, ein bösartiges HTTP POST Paket zu senden, was zu einem Out-of-Bounds Read und einem Absturz in der find_boundary() Funktion führt. Ein entfernter, anonymer Angreifer kann diese Schwachstelle ausnutzen, um einen Denial-of-Service-Zustand zu verursachen."
-        }
-      ],
       "product_status": {
         "known_affected": [
-          "67646"
+          "T031156",
+          "67646",
+          "T055947",
+          "T031155"
         ]
       },
       "release_date": "2023-11-14T23:00:00.000+00:00",
