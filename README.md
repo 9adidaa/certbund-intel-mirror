@@ -61,7 +61,7 @@ Elle vise à permettre aux équipes techniques, CTI et SOC de comprendre, collec
    ---
 
    <!-- STATUS:START -->
-Last CI success: 2026-12-03 22:02 UTC
+Last CI success: 2026-12-04 11:30 UTC
 
 ### Validation
 | Check | Status |
@@ -72,7 +72,7 @@ Last CI success: 2026-12-03 22:02 UTC
 | Tests executed | **11 passed** |
 
 ### Dataset size
-- Advisories: **30303**
+- Advisories: **30334**
 - Unique CVEs: **46702**
 
 <!-- STATUS:END -->

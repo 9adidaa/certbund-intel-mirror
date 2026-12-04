@@ -52,16 +52,6 @@
       },
       {
         "category": "external",
-        "summary": "Oracle Linux Security Advisory ELSA-2024-0768 vom 2024-02-12",
-        "url": "https://linux.oracle.com/errata/ELSA-2024-0768.html"
-      },
-      {
-        "category": "external",
-        "summary": "Rocky Linux Security Advisory RLSA-2024:0768 vom 2024-03-12",
-        "url": "https://errata.build.resf.org/RLSA-2024:0768"
-      },
-      {
-        "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2024:0750 vom 2024-02-08",
         "url": "https://access.redhat.com/errata/RHSA-2024:0750"
       },
@@ -82,6 +72,16 @@
       },
       {
         "category": "external",
+        "summary": "Oracle Linux Security Advisory ELSA-2024-0768 vom 2024-02-12",
+        "url": "https://linux.oracle.com/errata/ELSA-2024-0768.html"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2024:0768 vom 2024-03-12",
+        "url": "https://errata.build.resf.org/RLSA-2024:0768"
+      },
+      {
+        "category": "external",
         "summary": "Red Hat Security Advisory RHSA-2024:1686 vom 2024-04-04",
         "url": "https://access.redhat.com/errata/RHSA-2024:1686"
       },
@@ -89,17 +89,22 @@
         "category": "external",
         "summary": "IBM Security Bulletin 7148094 vom 2024-04-11",
         "url": "https://www.ibm.com/support/pages/node/7148094"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9490-1 vom 2026-12-04",
+        "url": "https://ubuntu.com/security/notices/USN-9490-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Red Hat Enterprise Linux (libmaxminddb): Schwachstelle ermöglicht Denial of Service",
     "tracking": {
-      "current_release_date": "2024-04-11T22:00:00.000+00:00",
+      "current_release_date": "2026-12-03T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T18:05:01.324+00:00",
+        "date": "2026-12-04T10:16:57.306+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2024-0333",
@@ -134,10 +139,15 @@
           "date": "2024-04-11T22:00:00.000+00:00",
           "number": "6",
           "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-03T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -304,18 +314,29 @@
         ],
         "category": "vendor",
         "name": "Red Hat"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
   "vulnerabilities": [
     {
       "cve": "CVE-2020-28241",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es besteht eine Schwachstelle in Red Hat Enterprise Linux. Dieser Fehler besteht in der Komponente libmaxminddb aufgrund eines unsachgemäßen Initialisierungsproblems. Durch Senden einer speziell gestalteten MaxMind DB-Datei, die von einer mit libmaxminddb verknüpften Anwendung geparst wird, kann ein entfernter, anonymer Angreifer diese Schwachstelle ausnutzen, um einen Denial-of-Service-Zustand zu verursachen. Eine erfolgreiche Ausnutzung erfordert eine Benutzerinteraktion."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "T022954",
@@ -324,6 +345,7 @@
           "67646",
           "T032645",
           "T032646",
+          "T055947",
           "T025742",
           "T026435",
           "T004914",
