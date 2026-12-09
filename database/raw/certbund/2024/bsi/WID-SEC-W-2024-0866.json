@@ -109,17 +109,22 @@
         "category": "external",
         "summary": "Gentoo Linux Security Advisory GLSA-202407-11 vom 2024-07-05",
         "url": "https://security.gentoo.org/glsa/202407-11"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9675-1 vom 2026-12-07",
+        "url": "https://ubuntu.com/security/notices/USN-9675-1"
       }
     ],
     "source_lang": "en-US",
     "title": "PuTTY: Schwachstelle ermöglicht Erlangen des privaten Schlüssels",
     "tracking": {
-      "current_release_date": "2024-07-04T22:00:00.000+00:00",
+      "current_release_date": "2026-12-07T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T18:07:39.067+00:00",
+        "date": "2026-12-08T10:13:15.760+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2024-0866",
@@ -154,10 +159,15 @@
           "date": "2024-07-04T22:00:00.000+00:00",
           "number": "6",
           "summary": "Neue Updates von Gentoo aufgenommen"
+        },
+        {
+          "date": "2026-12-07T23:00:00.000+00:00",
+          "number": "7",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -252,6 +262,17 @@
                   "name": "Open Source FileZilla <3.67.0",
                   "product_id": "T034122"
                 }
+              },
+              {
+                "category": "product_version",
+                "name": "3.67.0",
+                "product": {
+                  "name": "Open Source FileZilla 3.67.0",
+                  "product_id": "T034122-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:filezilla:filezilla_client:3.67.0"
+                  }
+                }
               }
             ],
             "category": "product_name",
@@ -269,10 +290,29 @@
               },
               {
                 "category": "product_version_range",
+                "name": ">=0.68",
+                "product": {
+                  "name": "Open Source PuTTY >=0.68",
+                  "product_id": "T009529-fixed"
+                }
+              },
+              {
+                "category": "product_version_range",
                 "name": "<0.81",
                 "product": {
                   "name": "Open Source PuTTY <0.81",
                   "product_id": "T034121"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "0.81",
+                "product": {
+                  "name": "Open Source PuTTY 0.81",
+                  "product_id": "T034121-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:simon_tatham:putty:0.81"
+                  }
                 }
               }
             ],
@@ -288,6 +328,17 @@
                   "name": "Open Source TortoiseGit <2.15.0.1",
                   "product_id": "T034124"
                 }
+              },
+              {
+                "category": "product_version",
+                "name": "2.15.0.1",
+                "product": {
+                  "name": "Open Source TortoiseGit 2.15.0.1",
+                  "product_id": "T034124-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:tortoisegit:tortoisegit:2.15.0.1"
+                  }
+                }
               }
             ],
             "category": "product_name",
@@ -302,6 +353,17 @@
                   "name": "Open Source WinSCP <6.3.3",
                   "product_id": "T034123"
                 }
+              },
+              {
+                "category": "product_version",
+                "name": "6.3.3",
+                "product": {
+                  "name": "Open Source WinSCP 6.3.3",
+                  "product_id": "T034123-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:winscp:winscp:6.3.3"
+                  }
+                }
               }
             ],
             "category": "product_name",
@@ -310,25 +372,41 @@
         ],
         "category": "vendor",
         "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
   "vulnerabilities": [
     {
       "cve": "CVE-2024-31497",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in PuTTY und Anwendungen, die PuTTY nutzen, wie z.B. FileZilla, WinSCP und TortoiseGit. Bei der Berechnung von 521-bit ECDSA Signaturen (z.B. ecdsa-sha2-nistp521) wird ein schwacher NONCE verwendet. Ein Angreifer kann bei Kenntnis ausreichend vieler mit einem Schlüssel angefertigten Signaturen den verwendeten privaten Schlüssel rekonstruieren. Derartige Signaturen können z.B. öffentliche Commit-Signaturen in Git-Systemen sein. Die Entwickler weisen darauf hin, dass ECDSA Verfahren mit anderen Schlüssellängen und insbesondere \"Ed25519\" nicht betroffen sind. Nutzern wird empfohlen, betroffene Schlüssel nicht mehr zu verwenden und insbesondere die SSH Berechtigung für diese Schlüssel zu entziehen (aus der \"authorized_keys\" Datei entfernen)."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "T004077",
           "2951",
+          "T055947",
+          "T034121",
           "T012167",
           "T016872",
-          "74185"
+          "T034124",
+          "74185",
+          "T034123",
+          "T034122"
         ]
       },
       "release_date": "2024-04-15T22:00:00.000+00:00",
