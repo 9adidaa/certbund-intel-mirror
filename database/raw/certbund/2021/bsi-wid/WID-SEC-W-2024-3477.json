@@ -74,17 +74,22 @@
         "category": "external",
         "summary": "Gentoo Linux Security Advisory GLSA-202412-08 vom 2024-12-07",
         "url": "https://security.gentoo.org/glsa/202412-08"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9754-1 vom 2026-12-09",
+        "url": "https://ubuntu.com/security/notices/USN-9754-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Icinga: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2024-12-08T23:00:00.000+00:00",
+      "current_release_date": "2026-12-09T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-12-09T09:22:04.614+00:00",
+        "date": "2026-12-10T10:51:27.817+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.10"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2024-3477",
@@ -109,10 +114,15 @@
           "date": "2024-12-08T23:00:00.000+00:00",
           "number": "4",
           "summary": "Neue Updates von Gentoo aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -200,21 +210,33 @@
         ],
         "category": "vendor",
         "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
   "vulnerabilities": [
     {
       "cve": "CVE-2021-32739",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Icinga. Der Fehler besteht, weil es möglich ist, die Identität eines Endpunkts oder eines API-Benutzers durch Senden speziell gestalteter Abfragen an \"ApiListener\"-Objekte zu erhalten. Ein entfernter authentifizierter Angreifer kann diese Schwachstelle ausnutzen, um seine Privilegien zu erweitern."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "2951",
+          "T055947",
           "T019829",
           "T012167",
           "T019828"
@@ -225,15 +247,10 @@
     },
     {
       "cve": "CVE-2021-32743",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Icinga. Der Fehler besteht in den Objekttypen von \"IdoMysqlConnection\" und \"IdoPgsqlConnection\" durch das Senden speziell gestalteter Anfragen. Ein entfernter authentifizierter Angreifer kann diese Schwachstelle ausnutzen, um vertrauliche Informationen offenzulegen."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "2951",
+          "T055947",
           "T019829",
           "T012167",
           "T019828"

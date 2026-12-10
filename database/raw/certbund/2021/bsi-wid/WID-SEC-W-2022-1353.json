@@ -109,17 +109,22 @@
         "category": "external",
         "summary": "SUSE Security Update SUSE-SU-2024:0196-1 vom 2024-01-23",
         "url": "https://lists.suse.com/pipermail/sle-security-updates/2024-January/017743.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9733-1 vom 2026-12-08",
+        "url": "https://ubuntu.com/security/notices/USN-9733-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Ansible Tower: Schwachstelle ermöglicht Offenlegung von Informationen",
     "tracking": {
-      "current_release_date": "2024-01-23T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T17:34:54.080+00:00",
+        "date": "2026-12-09T09:42:18.220+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2022-1353",
@@ -169,10 +174,15 @@
           "date": "2024-01-23T23:00:00.000+00:00",
           "number": "9",
           "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "10",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -214,15 +224,29 @@
       {
         "branches": [
           {
-            "category": "product_name",
-            "name": "Open Source Ansible Tower < 3.8.2",
-            "product": {
-              "name": "Open Source Ansible Tower < 3.8.2",
-              "product_id": "T018817",
-              "product_identification_helper": {
-                "cpe": "cpe:/a:open_source:ansible_tower:3.8.2"
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<3.8.2",
+                "product": {
+                  "name": "Open Source Ansible Tower <3.8.2",
+                  "product_id": "T018817"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "3.8.2",
+                "product": {
+                  "name": "Open Source Ansible Tower 3.8.2",
+                  "product_id": "T018817-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:open_source:ansible_tower:3.8.2"
+                  }
+                }
               }
-            }
+            ],
+            "category": "product_name",
+            "name": "Ansible Tower"
           }
         ],
         "category": "vendor",
@@ -261,24 +285,37 @@
         ],
         "category": "vendor",
         "name": "SUSE"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
   "vulnerabilities": [
     {
       "cve": "CVE-2021-3447",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Ansible Tower. Der Fehler besteht aufgrund eines fehlenden Schutzes in der Funktion \"no_log\". Dadurch waren in mehreren Modulen Parameter und andere Secrets über die Logs einsehbar. Ein lokaler, authentifizierter Angreifer kann diese Sicherheitslücke ausnutzen, um vertrauliche Informationen offenzulegen."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "2951",
           "T002207",
           "67646",
-          "398363"
+          "T055947",
+          "398363",
+          "T018817"
         ]
       },
       "release_date": "2021-04-07T22:00:00.000+00:00",

@@ -94,17 +94,22 @@
         "category": "external",
         "summary": "IBM Security Bulletin 7160134 vom 2024-07-12",
         "url": "https://www.ibm.com/support/pages/node/7160134"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9737-1 vom 2026-12-08",
+        "url": "https://ubuntu.com/security/notices/USN-9737-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Drupal: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2024-07-11T22:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T17:37:29.687+00:00",
+        "date": "2026-12-09T09:41:49.714+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2022-1948",
@@ -164,10 +169,15 @@
           "date": "2024-07-11T22:00:00.000+00:00",
           "number": "11",
           "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "12",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "11"
+      "version": "12"
     }
   },
   "product_tree": {
@@ -182,6 +192,17 @@
                 "product": {
                   "name": "IBM QRadar SIEM <7.5.0 UP9",
                   "product_id": "T036127"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "7.5.0 UP9",
+                "product": {
+                  "name": "IBM QRadar SIEM 7.5.0 UP9",
+                  "product_id": "T036127-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:qradar_siem:7.5.0_up9"
+                  }
                 }
               }
             ],
@@ -222,6 +243,17 @@
                 }
               },
               {
+                "category": "product_version",
+                "name": "7.66",
+                "product": {
+                  "name": "Open Source Drupal 7.66",
+                  "product_id": "T014038-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:drupal:drupal:7.66"
+                  }
+                }
+              },
+              {
                 "category": "product_version_range",
                 "name": "<8.5.15",
                 "product": {
@@ -230,11 +262,33 @@
                 }
               },
               {
+                "category": "product_version",
+                "name": "8.5.15",
+                "product": {
+                  "name": "Open Source Drupal 8.5.15",
+                  "product_id": "T014039-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:drupal:drupal:8.5.15"
+                  }
+                }
+              },
+              {
                 "category": "product_version_range",
                 "name": "<8.6.15",
                 "product": {
                   "name": "Open Source Drupal <8.6.15",
                   "product_id": "T014040"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "8.6.15",
+                "product": {
+                  "name": "Open Source Drupal 8.6.15",
+                  "product_id": "T014040-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:drupal:drupal:8.6.15"
+                  }
                 }
               }
             ],
@@ -273,6 +327,17 @@
                   "name": "SolarWinds Platform <2023.3",
                   "product_id": "T028897"
                 }
+              },
+              {
+                "category": "product_version",
+                "name": "2023.3",
+                "product": {
+                  "name": "SolarWinds Platform 2023.3",
+                  "product_id": "T028897-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:solarwinds:orion_platform:2023.3"
+                  }
+                }
               }
             ],
             "category": "product_name",
@@ -293,6 +358,17 @@
                   "name": "Tenable Security Nessus <10.5.0",
                   "product_id": "T026604"
                 }
+              },
+              {
+                "category": "product_version",
+                "name": "10.5.0",
+                "product": {
+                  "name": "Tenable Security Nessus 10.5.0",
+                  "product_id": "T026604-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:tenable:nessus:10.5.0"
+                  }
+                }
               }
             ],
             "category": "product_name",
@@ -301,22 +377,37 @@
         ],
         "category": "vendor",
         "name": "Tenable Security"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
   "vulnerabilities": [
     {
       "cve": "CVE-2019-10909",
-      "notes": [
-        {
-          "category": "description",
-          "text": "In Drupal existiert eine Cross-Site Scripting Schwachstelle. HTML und Script-Eingaben werden in der \"PHP templating engine\" nicht ordnungsgemäß überprüft, bevor sie an den Benutzer zurückgegeben werden. Ein entfernter authentisierter Angreifer kann durch Ausnutzung dieser Schwachstelle beliebigen HTML- und Script-Code durch den Browser des Benutzers im Kontext der betroffenen Seite ausführen. Zur erfolgreichen Ausnutzung dieser Schwachstelle muss der Angreifer den Benutzer dazu bringen, eine modifizierte URL oder Webseite in seinem Web-Browser zu öffnen."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T014040",
           "T026604",
+          "T055947",
+          "T014038",
           "5930",
+          "T014039",
           "T028897",
           "T036127",
           "T004914"
@@ -327,16 +418,14 @@
     },
     {
       "cve": "CVE-2019-11358",
-      "notes": [
-        {
-          "category": "description",
-          "text": "In Drupal existiert eine Cross-Site Scripting Schwachstelle. HTML und Script-Eingaben werden in der \"PHP templating engine\" nicht ordnungsgemäß überprüft, bevor sie an den Benutzer zurückgegeben werden. Ein entfernter authentisierter Angreifer kann durch Ausnutzung dieser Schwachstelle beliebigen HTML- und Script-Code durch den Browser des Benutzers im Kontext der betroffenen Seite ausführen. Zur erfolgreichen Ausnutzung dieser Schwachstelle muss der Angreifer den Benutzer dazu bringen, eine modifizierte URL oder Webseite in seinem Web-Browser zu öffnen."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T014040",
           "T026604",
+          "T055947",
+          "T014038",
           "5930",
+          "T014039",
           "T028897",
           "T036127",
           "T004914"
@@ -347,15 +436,13 @@
     },
     {
       "cve": "CVE-2019-10910",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es besteht eine Schwachstelle in Drupal aufgrund fehlender Validierung von Benutzereingaben bezüglich des Wertes \"Service-ID\". Ein Angreifer kann dies ausnutzen, um beliebigen Code auszuführen."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T014040",
           "T026604",
+          "T055947",
+          "T014038",
+          "T014039",
           "T028897",
           "T036127",
           "T004914"
@@ -366,15 +453,13 @@
     },
     {
       "cve": "CVE-2019-10911",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es besteht eine Schwachstelle in Drupal aufgrund von Fehlern bei der Gültigkeitsprüfung des \"remember me cookie\". Ein Angreifer kann dies ausnutzen, indem er ein bestehendes Cookie ändert, um sich als ein anderer Benutzer zu authentifizieren. Dies funktioniert, wenn der andere Benutzer den gleichen Passwort-Hash hat oder wenn die Passwort-Überprüfung extern durchgeführt wird."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T014040",
           "T026604",
+          "T055947",
+          "T014038",
+          "T014039",
           "T028897",
           "T036127",
           "T004914"
@@ -384,15 +469,13 @@
       "title": "CVE-2019-10911"
     },
     {
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es gibt eine Schwachstelle in Drupal in der Komponente \"jQuery\". Ein unbeabsichtigtes Verhalten in \"jQuery.extend(true, {}, ....)\" ermöglicht einem Angreifer das Modifizieren von Objekten."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T014040",
           "T026604",
+          "T055947",
+          "T014038",
+          "T014039",
           "T028897",
           "T036127",
           "T004914"
@@ -401,15 +484,13 @@
       "release_date": "2019-04-17T22:00:00.000+00:00"
     },
     {
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es gibt eine Schwachstelle in Drupal im Modul \"Stage File Proxy\", wenn die Option \"Hot Link\" deaktiviert ist (Standard). Angeforderte URLs werden nicht ausreichend validiert. Durch wiederholtes Senden von Anfragen für nicht vorhandene Dateien kann ein Angreifer einen Denial of Service Zustand auslösen."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T014040",
           "T026604",
+          "T055947",
+          "T014038",
+          "T014039",
           "T028897",
           "T036127",
           "T004914"
@@ -418,15 +499,13 @@
       "release_date": "2019-04-17T22:00:00.000+00:00"
     },
     {
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es besteht eine Schwachstelle in Drupal im Modul \"TableField\" aufgrund einer unzureichenden Validierung serialisierter Daten. Dies ermöglicht einem Angreifer, Objekte zu injizieren, um beliebigen Code auszuführen. Für eine erfolgreiche Ausnutzung benötigt der Angreifer die Berechtigung \"export tablefield\"."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T014040",
           "T026604",
+          "T055947",
+          "T014038",
+          "T014039",
           "T028897",
           "T036127",
           "T004914"

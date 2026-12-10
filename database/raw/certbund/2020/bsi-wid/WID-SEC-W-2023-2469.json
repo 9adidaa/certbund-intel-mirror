@@ -114,17 +114,22 @@
         "category": "external",
         "summary": "SUSE Security Update SUSE-SU-2024:1509-1 vom 2024-05-06",
         "url": "https://lists.suse.com/pipermail/sle-security-updates/2024-May/018463.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9733-1 vom 2026-12-08",
+        "url": "https://ubuntu.com/security/notices/USN-9733-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Ansible: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
     "tracking": {
-      "current_release_date": "2024-05-06T22:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T17:58:58.564+00:00",
+        "date": "2026-12-09T09:41:56.518+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2023-2469",
@@ -169,10 +174,15 @@
           "date": "2024-05-06T22:00:00.000+00:00",
           "number": "8",
           "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "9",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -224,11 +234,33 @@
                 }
               },
               {
+                "category": "product_version",
+                "name": "2.9.13",
+                "product": {
+                  "name": "Open Source Ansible 2.9.13",
+                  "product_id": "T017191-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:open_source:ansible:2.9.13"
+                  }
+                }
+              },
+              {
                 "category": "product_version_range",
                 "name": "<2.8.15",
                 "product": {
                   "name": "Open Source Ansible <2.8.15",
                   "product_id": "T017192"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "2.8.15",
+                "product": {
+                  "name": "Open Source Ansible 2.8.15",
+                  "product_id": "T017192-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:open_source:ansible:2.8.15"
+                  }
                 }
               }
             ],
@@ -247,10 +279,26 @@
               },
               {
                 "category": "product_version_range",
+                "name": "<=3.7.2",
+                "product": {
+                  "name": "Open Source Ansible Tower <=3.7.2",
+                  "product_id": "T017017-fixed"
+                }
+              },
+              {
+                "category": "product_version_range",
                 "name": "<=3.6.5",
                 "product": {
                   "name": "Open Source Ansible Tower <=3.6.5",
                   "product_id": "T017050"
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<=3.6.5",
+                "product": {
+                  "name": "Open Source Ansible Tower <=3.6.5",
+                  "product_id": "T017050-fixed"
                 }
               }
             ],
@@ -294,23 +342,37 @@
         ],
         "category": "vendor",
         "name": "SUSE"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
   "vulnerabilities": [
     {
       "cve": "CVE-2020-14365",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in der Ansible Engine und Ansible Tower. Sie beruht darauf, dass GPG Signaturen nicht beachtet werden, wenn Pakete mit dem \"dnf\" Modul installiert werden und \"disable_gpg_check\" auf \"FALSE\" gesetzt ist (Standardeinstellung). Ein Angreifer kann dieses nutzen und Sicherheitsmechanismen umgehen und so beliebige Pakete installieren."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "T015361",
           "2951",
           "T002207",
+          "T055947",
+          "T017191",
+          "T017192",
           "398363"
         ],
         "last_affected": [

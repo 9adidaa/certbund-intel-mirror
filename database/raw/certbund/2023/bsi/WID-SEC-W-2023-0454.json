@@ -52,11 +52,6 @@
       },
       {
         "category": "external",
-        "summary": "Debian Security Advisory DLA-3343 vom 2023-02-25",
-        "url": "https://lists.debian.org/debian-lts-announce/2023/02/msg00037.html"
-      },
-      {
-        "category": "external",
         "summary": "NIST Vulnerability Database vom 2023-02-22",
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-26314"
       },
@@ -64,17 +59,27 @@
         "category": "external",
         "summary": "Debian Bug report logs",
         "url": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=972146"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DLA-3343 vom 2023-02-25",
+        "url": "https://lists.debian.org/debian-lts-announce/2023/02/msg00037.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9631-1 vom 2026-12-07",
+        "url": "https://ubuntu.com/security/notices/USN-9631-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Mono: Schwachstelle ermöglicht Codeausführung",
     "tracking": {
-      "current_release_date": "2023-02-26T23:00:00.000+00:00",
+      "current_release_date": "2026-12-08T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T17:44:37.645+00:00",
+        "date": "2026-12-09T09:42:40.155+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2023-0454",
@@ -89,10 +94,15 @@
           "date": "2023-02-26T23:00:00.000+00:00",
           "number": "2",
           "summary": "Neue Updates von Debian aufgenommen"
+        },
+        {
+          "date": "2026-12-08T23:00:00.000+00:00",
+          "number": "3",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -117,34 +127,60 @@
       {
         "branches": [
           {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "debian <6.8.0.105+dfsg-3.3",
+                "product": {
+                  "name": "Open Source Mono debian <6.8.0.105+dfsg-3.3",
+                  "product_id": "T026497"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "debian 6.8.0.105+dfsg-3.3",
+                "product": {
+                  "name": "Open Source Mono debian 6.8.0.105+dfsg-3.3",
+                  "product_id": "T026497-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:mono:mono:debian__6.8.0.105dfsg-3.3"
+                  }
+                }
+              }
+            ],
             "category": "product_name",
-            "name": "Open Source Mono debian < 6.8.0.105+dfsg-3.3",
+            "name": "Mono"
+          }
+        ],
+        "category": "vendor",
+        "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
             "product": {
-              "name": "Open Source Mono debian < 6.8.0.105+dfsg-3.3",
-              "product_id": "T026497",
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
               "product_identification_helper": {
-                "cpe": "cpe:/a:mono:mono:debian__6.8.0.105dfsg-3.3"
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
               }
             }
           }
         ],
         "category": "vendor",
-        "name": "Open Source"
+        "name": "Ubuntu"
       }
     ]
   },
   "vulnerabilities": [
     {
       "cve": "CVE-2023-26314",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Mono. Der MIME-Typ application/x-ms-dos-executable ist mit einem nicht-sandboxed Mono CLR-Interpreter verbunden. Ein Angreifer kann diese Schwachstelle ausnutzen, um beliebigen Code zur Ausführung zu bringen."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "2951",
+          "T055947",
           "T026497"
         ]
       },
