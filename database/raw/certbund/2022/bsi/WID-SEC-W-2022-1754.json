@@ -29,7 +29,7 @@
       },
       {
         "category": "general",
-        "text": "- Linux\n- Windows\n- Sonstiges",
+        "text": "- Linux\n- Sonstiges\n- Windows",
         "title": "Betroffene Betriebssysteme"
       }
     ],
@@ -52,8 +52,13 @@
       },
       {
         "category": "external",
-        "summary": "IBM Security Bulletin 6855661 vom 2023-07-21",
-        "url": "https://www.ibm.com/support/pages/node/6855661"
+        "summary": "IBM Security Advisory vom 2022-10-17",
+        "url": "https://www.ibm.com/support/pages/node/6829907"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 6853679 vom 2023-01-09",
+        "url": "https://www.ibm.com/support/pages/node/6853679"
       },
       {
         "category": "external",
@@ -62,24 +67,24 @@
       },
       {
         "category": "external",
-        "summary": "IBM Security Advisory vom 2022-10-17",
-        "url": "https://www.ibm.com/support/pages/node/6829907"
+        "summary": "IBM Security Bulletin 6855661 vom 2023-07-21",
+        "url": "https://www.ibm.com/support/pages/node/6855661"
       },
       {
         "category": "external",
-        "summary": "IBM Security Bulletin 6853679 vom 2023-01-09",
-        "url": "https://www.ibm.com/support/pages/node/6853679"
+        "summary": "IBM Security Bulletin 6837857 vom 2026-12-10",
+        "url": "https://www.ibm.com/support/pages/node/6837857"
       }
     ],
     "source_lang": "en-US",
     "title": "IBM WebSphere Application Server: Schwachstelle ermöglicht Darstellen falscher Informationen",
     "tracking": {
-      "current_release_date": "2023-07-23T22:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T17:36:37.780+00:00",
+        "date": "2026-12-11T10:48:47.430+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2022-1754",
@@ -104,10 +109,15 @@
           "date": "2023-07-23T22:00:00.000+00:00",
           "number": "4",
           "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Neue Updates von IBM aufgenommen"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -132,13 +142,30 @@
       {
         "branches": [
           {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "10.0.0.0-10.0.0.26",
+                "product": {
+                  "name": "IBM Integration Bus 10.0.0.0-10.0.0.26",
+                  "product_id": "T023793",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:integration_bus:10.0.0.0_-_10.0.0.26"
+                  }
+                }
+              }
+            ],
             "category": "product_name",
-            "name": "IBM Integration Bus 10.0.0.0 - 10.0.0.26",
+            "name": "Integration Bus"
+          },
+          {
+            "category": "product_name",
+            "name": "IBM Rational ClearCase",
             "product": {
-              "name": "IBM Integration Bus 10.0.0.0 - 10.0.0.26",
-              "product_id": "T023793",
+              "name": "IBM Rational ClearCase",
+              "product_id": "T004180",
               "product_identification_helper": {
-                "cpe": "cpe:/a:ibm:integration_bus:10.0.0.0_-_10.0.0.26"
+                "cpe": "cpe:/a:ibm:rational_clearcase:-"
               }
             }
           },
@@ -156,8 +183,8 @@
           {
             "branches": [
               {
-                "category": "product_name",
-                "name": "IBM WebSphere Application Server 8.0",
+                "category": "product_version",
+                "name": "8",
                 "product": {
                   "name": "IBM WebSphere Application Server 8.0",
                   "product_id": "389357",
@@ -167,8 +194,8 @@
                 }
               },
               {
-                "category": "product_name",
-                "name": "IBM WebSphere Application Server 8.5",
+                "category": "product_version",
+                "name": "8.5",
                 "product": {
                   "name": "IBM WebSphere Application Server 8.5",
                   "product_id": "703851",
@@ -178,8 +205,8 @@
                 }
               },
               {
-                "category": "product_name",
-                "name": "IBM WebSphere Application Server 9.0",
+                "category": "product_version",
+                "name": "9",
                 "product": {
                   "name": "IBM WebSphere Application Server 9.0",
                   "product_id": "703852",
@@ -189,8 +216,8 @@
                 }
               },
               {
-                "category": "product_name",
-                "name": "IBM WebSphere Application Server 7.0",
+                "category": "product_version",
+                "name": "7",
                 "product": {
                   "name": "IBM WebSphere Application Server 7.0",
                   "product_id": "92986",
@@ -212,17 +239,12 @@
   "vulnerabilities": [
     {
       "cve": "CVE-2022-38712",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in IBM WebSphere Application Server. Der Fehler besteht aufgrund eines möglichen Man-in-the-Middle-Angriffs, der zu SOAPAction-Spoofing führt. Ein entfernter, anonymer Angreifer kann diese Schwachstelle ausnutzen, um unerwünschte oder nicht autorisierte Operationen auszuführen."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "92986",
           "389357",
           "T023793",
+          "T004180",
           "T019293",
           "T023840",
           "703851",

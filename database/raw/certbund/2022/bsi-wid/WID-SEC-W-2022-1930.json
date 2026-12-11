@@ -29,7 +29,7 @@
       },
       {
         "category": "general",
-        "text": "- UNIX\n- Linux\n- MacOS X\n- Windows",
+        "text": "- Linux\n- MacOS X\n- UNIX\n- Windows",
         "title": "Betroffene Betriebssysteme"
       }
     ],
@@ -52,11 +52,6 @@
       },
       {
         "category": "external",
-        "summary": "HCL Article KB0104902 vom 2023-06-05",
-        "url": "https://support.hcltechsw.com/csm?id=kb_article&sysparm_article=KB0104902"
-      },
-      {
-        "category": "external",
         "summary": "IBM Security Bulletin: 6833552 vom 2022-11-01",
         "url": "https://www.ibm.com/support/pages/node/6833552"
       },
@@ -74,17 +69,27 @@
         "category": "external",
         "summary": "IBM Security Bulletin 6853679 vom 2023-01-09",
         "url": "https://www.ibm.com/support/pages/node/6853679"
+      },
+      {
+        "category": "external",
+        "summary": "HCL Article KB0104902 vom 2023-06-05",
+        "url": "https://support.hcltechsw.com/csm?id=kb_article&sysparm_article=KB0104902"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 6837857 vom 2026-12-10",
+        "url": "https://www.ibm.com/support/pages/node/6837857"
       }
     ],
     "source_lang": "en-US",
     "title": "IBM WebSphere Application Server: Schwachstelle ermöglicht Cross-Site Scripting",
     "tracking": {
-      "current_release_date": "2023-06-05T22:00:00.000+00:00",
+      "current_release_date": "2026-12-10T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T17:37:25.569+00:00",
+        "date": "2026-12-11T10:49:04.272+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2022-1930",
@@ -114,10 +119,15 @@
           "date": "2023-06-05T22:00:00.000+00:00",
           "number": "5",
           "summary": "Neue Updates von HCL aufgenommen"
+        },
+        {
+          "date": "2026-12-10T23:00:00.000+00:00",
+          "number": "6",
+          "summary": "Neue Updates von IBM aufgenommen"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -143,6 +153,17 @@
         "branches": [
           {
             "category": "product_name",
+            "name": "IBM Rational ClearCase",
+            "product": {
+              "name": "IBM Rational ClearCase",
+              "product_id": "T004180",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:ibm:rational_clearcase:-"
+              }
+            }
+          },
+          {
+            "category": "product_name",
             "name": "IBM Security Identity Manager",
             "product": {
               "name": "IBM Security Identity Manager",
@@ -164,21 +185,27 @@
             }
           },
           {
-            "category": "product_name",
-            "name": "IBM Tivoli Netcool/OMNIbus 8.1.0",
-            "product": {
-              "name": "IBM Tivoli Netcool/OMNIbus 8.1.0",
-              "product_id": "T025477",
-              "product_identification_helper": {
-                "cpe": "cpe:/a:ibm:tivoli_netcool%2fomnibus:8.1.0"
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "8.1.0",
+                "product": {
+                  "name": "IBM Tivoli Netcool/OMNIbus 8.1.0",
+                  "product_id": "T025477",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:tivoli_netcool%2fomnibus:8.1.0"
+                  }
+                }
               }
-            }
+            ],
+            "category": "product_name",
+            "name": "Tivoli Netcool/OMNIbus"
           },
           {
             "branches": [
               {
-                "category": "product_name",
-                "name": "IBM WebSphere Application Server 8.5",
+                "category": "product_version",
+                "name": "8.5",
                 "product": {
                   "name": "IBM WebSphere Application Server 8.5",
                   "product_id": "703851",
@@ -188,8 +215,8 @@
                 }
               },
               {
-                "category": "product_name",
-                "name": "IBM WebSphere Application Server 9.0",
+                "category": "product_version",
+                "name": "9",
                 "product": {
                   "name": "IBM WebSphere Application Server 9.0",
                   "product_id": "703852",
@@ -211,16 +238,11 @@
   "vulnerabilities": [
     {
       "cve": "CVE-2022-40750",
-      "notes": [
-        {
-          "category": "description",
-          "text": "In IBM WebSphere Application Server existiert eine Cross-Site Scripting Schwachstelle. HTML und Script-Eingaben werden nicht ordnungsgemäß überprüft, bevor sie an den Benutzer zurückgegeben werden. Ein entfernter, authentisierter Angreifer kann durch Ausnutzung dieser Schwachstelle beliebigen HTML- und Script-Code durch den Browser des Benutzers im Kontext der betroffenen Seite ausführen. Zur erfolgreichen Ausnutzung ist eine Benutzeraktion erforderlich."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "T011128",
           "T025477",
+          "T004180",
           "T019293",
           "T023840",
           "703851",

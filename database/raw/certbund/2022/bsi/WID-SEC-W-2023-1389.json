@@ -29,7 +29,7 @@
       },
       {
         "category": "general",
-        "text": "- UNIX\n- Linux",
+        "text": "- Linux\n- UNIX",
         "title": "Betroffene Betriebssysteme"
       }
     ],
@@ -52,18 +52,8 @@
       },
       {
         "category": "external",
-        "summary": "Amazon Linux Security Advisory ALAS-2023-1765 vom 2023-06-09",
-        "url": "https://alas.aws.amazon.com/ALAS-2023-1765.html"
-      },
-      {
-        "category": "external",
-        "summary": "Amazon Linux Security Advisory ALAS2-2023-2077 vom 2023-06-08",
-        "url": "https://alas.aws.amazon.com/AL2/ALAS-2023-2077.html"
-      },
-      {
-        "category": "external",
-        "summary": "Red Hat Security Advisory RHSA-2022:4690 vom 2022-05-19",
-        "url": "https://access.redhat.com/errata/RHSA-2022:4690"
+        "summary": "Red Hat Security Advisory vom 2022-05-10",
+        "url": "https://access.redhat.com/errata/RHSA-2022:1934"
       },
       {
         "category": "external",
@@ -72,19 +62,34 @@
       },
       {
         "category": "external",
-        "summary": "Red Hat Security Advisory vom 2022-05-10",
-        "url": "https://access.redhat.com/errata/RHSA-2022:1934"
+        "summary": "Red Hat Security Advisory RHSA-2022:4690 vom 2022-05-19",
+        "url": "https://access.redhat.com/errata/RHSA-2022:4690"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS2-2023-2077 vom 2023-06-08",
+        "url": "https://alas.aws.amazon.com/AL2/ALAS-2023-2077.html"
+      },
+      {
+        "category": "external",
+        "summary": "Amazon Linux Security Advisory ALAS-2023-1765 vom 2023-06-09",
+        "url": "https://alas.aws.amazon.com/ALAS-2023-1765.html"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9595-1 vom 2026-12-07",
+        "url": "https://ubuntu.com/security/notices/USN-9595-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Red Hat Enterprise Linux (mod_auth_mellon): Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen",
     "tracking": {
-      "current_release_date": "2023-06-08T22:00:00.000+00:00",
+      "current_release_date": "2026-12-09T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T17:52:02.120+00:00",
+        "date": "2026-12-10T13:01:26.199+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2023-1389",
@@ -109,10 +114,15 @@
           "date": "2023-06-08T22:00:00.000+00:00",
           "number": "4",
           "summary": "Neue Updates von Amazon aufgenommen"
+        },
+        {
+          "date": "2026-12-09T23:00:00.000+00:00",
+          "number": "5",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -154,33 +164,51 @@
       {
         "branches": [
           {
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "8",
+                "product": {
+                  "name": "Red Hat Enterprise Linux 8",
+                  "product_id": "T014111",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/o:redhat:enterprise_linux:8"
+                  }
+                }
+              }
+            ],
             "category": "product_name",
-            "name": "Red Hat Enterprise Linux 8",
+            "name": "Enterprise Linux"
+          }
+        ],
+        "category": "vendor",
+        "name": "Red Hat"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
             "product": {
-              "name": "Red Hat Enterprise Linux 8",
-              "product_id": "T014111",
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
               "product_identification_helper": {
-                "cpe": "cpe:/o:redhat:enterprise_linux:8"
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
               }
             }
           }
         ],
         "category": "vendor",
-        "name": "Red Hat"
+        "name": "Ubuntu"
       }
     ]
   },
   "vulnerabilities": [
     {
       "cve": "CVE-2021-3639",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Red Hat Enterprise Linux. Der Fehler besteht aufgrund einer unsachgemäßen Bereinigung von Logout-URLs in der Komponente mod_auth_mellon. Ein entfernter, anonymer Angreifer kann diese Schwachstelle ausnutzen, um Sicherheitsmaßnahmen zu umgehen. Zur erfolgreichen Ausnutzung ist eine Benutzeraktion erforderlich."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T055947",
           "398363",
           "T004914",
           "T014111"
