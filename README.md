@@ -61,7 +61,7 @@ Elle vise à permettre aux équipes techniques, CTI et SOC de comprendre, collec
    ---
 
    <!-- STATUS:START -->
-Last CI success: 2026-12-13 09:55 UTC
+Last CI success: 2026-12-14 10:31 UTC
 
 ### Validation
 | Check | Status |
