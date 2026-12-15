@@ -29,7 +29,7 @@
       },
       {
         "category": "general",
-        "text": "- UNIX\n- Linux\n- Windows\n- Sonstiges",
+        "text": "- Linux\n- Sonstiges\n- UNIX\n- Windows",
         "title": "Betroffene Betriebssysteme"
       }
     ],
@@ -114,17 +114,22 @@
         "category": "external",
         "summary": "SUSE Security Update SUSE-SU-2024:0103-1 vom 2024-01-15",
         "url": "https://lists.suse.com/pipermail/sle-security-updates/2024-January/017656.html"
+      },
+      {
+        "category": "external",
+        "summary": "IBM Security Bulletin 7300202 vom 2026-12-14",
+        "url": "https://www.ibm.com/support/pages/node/7300202"
       }
     ],
     "source_lang": "en-US",
     "title": "Ruby on Rails: Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2024-01-15T23:00:00.000+00:00",
+      "current_release_date": "2026-12-14T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-08-15T17:50:05.078+00:00",
+        "date": "2026-12-15T11:50:54.011+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.5"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2023-1093",
@@ -194,10 +199,15 @@
           "date": "2024-01-15T23:00:00.000+00:00",
           "number": "13",
           "summary": "Neue Updates von SUSE aufgenommen"
+        },
+        {
+          "date": "2026-12-14T23:00:00.000+00:00",
+          "number": "14",
+          "summary": "Neue Updates von IBM aufgenommen"
         }
       ],
       "status": "final",
-      "version": "13"
+      "version": "14"
     }
   },
   "product_tree": {
@@ -241,22 +251,61 @@
           {
             "branches": [
               {
-                "category": "product_name",
-                "name": "Open Source Ruby on Rails < 5.2.4.3",
+                "category": "product_version",
+                "name": "9.2",
                 "product": {
-                  "name": "Open Source Ruby on Rails < 5.2.4.3",
-                  "product_id": "T016560",
+                  "name": "IBM License Metric Tool 9.2",
+                  "product_id": "T031605",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:ibm:license_metric_tool:9.2"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "License Metric Tool"
+          }
+        ],
+        "category": "vendor",
+        "name": "IBM"
+      },
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<5.2.4.3",
+                "product": {
+                  "name": "Open Source Ruby on Rails <5.2.4.3",
+                  "product_id": "T016560"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "5.2.4.3",
+                "product": {
+                  "name": "Open Source Ruby on Rails 5.2.4.3",
+                  "product_id": "T016560-fixed",
                   "product_identification_helper": {
                     "cpe": "cpe:/a:rubyonrails:ruby_on_rails:5.2.4.3"
                   }
                 }
               },
               {
-                "category": "product_name",
-                "name": "Open Source Ruby on Rails < 6.0.3.1",
+                "category": "product_version_range",
+                "name": "<6.0.3.1",
                 "product": {
-                  "name": "Open Source Ruby on Rails < 6.0.3.1",
-                  "product_id": "T016561",
+                  "name": "Open Source Ruby on Rails <6.0.3.1",
+                  "product_id": "T016561"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "6.0.3.1",
+                "product": {
+                  "name": "Open Source Ruby on Rails 6.0.3.1",
+                  "product_id": "T016561-fixed",
                   "product_identification_helper": {
                     "cpe": "cpe:/a:rubyonrails:ruby_on_rails:6.0.3.1"
                   }
@@ -292,16 +341,13 @@
   "vulnerabilities": [
     {
       "cve": "CVE-2020-8162",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Ruby on Rails im \"ActiveStorage's S3\" Adapter. Sie ist auf eine mögliche Manipulation der Dateilänge durch den Angreifer zurückzuführen. Ein entfernter, anonymer Angreifer kann diese Schwachstelle ausnutzen, um Sicherheitsvorkehrungen zu umgehen."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T016561",
+          "T016560",
           "2951",
           "T002207",
+          "T031605",
           "T017494"
         ]
       },
@@ -310,16 +356,13 @@
     },
     {
       "cve": "CVE-2020-8164",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Ruby on Rails in der Komponente ActionPack in \"Strong Parameters\". Teilweise können Informationen von \"Strong Parameters\" eingesehen werden. Ein entfernter, anonymer Angreifer kann diese Schwachstelle ausnutzen, um Informationen offenzulegen."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T016561",
+          "T016560",
           "2951",
-          "T002207"
+          "T002207",
+          "T031605"
         ]
       },
       "release_date": "2020-05-18T22:00:00.000+00:00",
@@ -327,16 +370,13 @@
     },
     {
       "cve": "CVE-2020-8165",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Ruby on Rails in den Komponenten \"MemCacheStore\" und \"RedisCacheStore\". Sie ist auf Fehler beim \"unmarshalling\" von Benutzereingaben zurückzuführen. Ein entfernter, anonymer Angreifer kann diese Schwachstellen ausnutzen, um beliebigen Programmcode auszuführen."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T016561",
+          "T016560",
           "2951",
-          "T002207"
+          "T002207",
+          "T031605"
         ]
       },
       "release_date": "2020-05-18T22:00:00.000+00:00",
@@ -344,16 +384,13 @@
     },
     {
       "cve": "CVE-2020-8166",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Ruby on Rails, welche darin besteht, dass CRSF-Tokens vom Angreifer umgeschrieben werden können. Dafür benötigt der Angreifer ein valides globales CSRF-Token. Ein entfernter, anonymer Angreifer kann diese Schwachstellen ausnutzen, um Dateien zu manipulieren."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T016561",
+          "T016560",
           "2951",
-          "T002207"
+          "T002207",
+          "T031605"
         ]
       },
       "release_date": "2020-05-18T22:00:00.000+00:00",
@@ -361,16 +398,13 @@
     },
     {
       "cve": "CVE-2020-8167",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine CSRF-Schwachstelle in Ruby on Rails in der Komponente \"rails-ujs\". Sie ermöglicht es einem Angreifer, ein Token zu einer von ihm definierten Domain zu senden. Ein entfernter, anonymer Angreifer kann diese Schwachstelle ausnutzen, um Informationen offenzulegen."
-        }
-      ],
       "product_status": {
         "known_affected": [
+          "T016561",
+          "T016560",
           "2951",
-          "T002207"
+          "T002207",
+          "T031605"
         ]
       },
       "release_date": "2020-05-18T22:00:00.000+00:00",
