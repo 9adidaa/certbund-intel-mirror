@@ -1,0 +1,2990 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "hoch"
+    },
+    "category": "csaf_base",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "de-DE",
+    "notes": [
+      {
+        "category": "legal_disclaimer",
+        "text": "Das BSI ist als Anbieter für die eigenen, zur Nutzung bereitgestellten Inhalte nach den allgemeinen Gesetzen verantwortlich. Nutzerinnen und Nutzer sind jedoch dafür verantwortlich, die Verwendung und/oder die Umsetzung der mit den Inhalten bereitgestellten Informationen sorgfältig im Einzelfall zu prüfen."
+      },
+      {
+        "category": "description",
+        "text": "Chrome ist ein Internet-Browser von Google.",
+        "title": "Produktbeschreibung"
+      },
+      {
+        "category": "summary",
+        "text": "Ein Angreifer kann mehrere Schwachstellen in Google Chrome ausnutzen, um beliebigen Programmcode auszuführen, Sicherheitsmaßnahmen zu umgehen, Informationen auszulesen oder seine Berechtigungen zu erweitern.",
+        "title": "Angriff"
+      },
+      {
+        "category": "general",
+        "text": "- Linux\n- MacOS X\n- UNIX\n- Windows",
+        "title": "Betroffene Betriebssysteme"
+      }
+    ],
+    "publisher": {
+      "category": "other",
+      "contact_details": "csaf-provider@cert-bund.de",
+      "name": "Bundesamt für Sicherheit in der Informationstechnik",
+      "namespace": "https://www.bsi.bund.de"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "WID-SEC-W-2026-5305 - CSAF Version",
+        "url": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5305.json"
+      },
+      {
+        "category": "self",
+        "summary": "WID-SEC-2026-5305 - Portal Version",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5305"
+      },
+      {
+        "category": "external",
+        "summary": "Google Chrome Stable Channel Update vom 2026-12-15",
+        "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+      }
+    ],
+    "source_lang": "en-US",
+    "title": "Google Chrome: Mehrere Schwachstellen",
+    "tracking": {
+      "current_release_date": "2026-12-15T23:00:00.000+00:00",
+      "generator": {
+        "date": "2026-12-16T10:35:49.384+00:00",
+        "engine": {
+          "name": "BSI-WID",
+          "version": "1.7.0"
+        }
+      },
+      "id": "WID-SEC-W-2026-5305",
+      "initial_release_date": "2026-12-15T23:00:00.000+00:00",
+      "revision_history": [
+        {
+          "date": "2026-12-15T23:00:00.000+00:00",
+          "number": "1",
+          "summary": "Initiale Fassung"
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "Linux <159.0.8154.107",
+                "product": {
+                  "name": "Google Chrome Linux <159.0.8154.107",
+                  "product_id": "T065300"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "Linux 159.0.8154.107",
+                "product": {
+                  "name": "Google Chrome Linux 159.0.8154.107",
+                  "product_id": "T065300-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:google:chrome:linux__159.0.8154.107"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "Mac <159.0.8154.107/.108",
+                "product": {
+                  "name": "Google Chrome Mac <159.0.8154.107/.108",
+                  "product_id": "T065301"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "Mac 159.0.8154.107/.108",
+                "product": {
+                  "name": "Google Chrome Mac 159.0.8154.107/.108",
+                  "product_id": "T065301-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:google:chrome:mac__159.0.8154.107.108"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "Windows <159.0.8154.107/.108",
+                "product": {
+                  "name": "Google Chrome Windows <159.0.8154.107/.108",
+                  "product_id": "T065302"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "Windows 159.0.8154.107/.108",
+                "product": {
+                  "name": "Google Chrome Windows 159.0.8154.107/.108",
+                  "product_id": "T065302-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:google:chrome:windows__159.0.8154.107.108"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Chrome"
+          }
+        ],
+        "category": "vendor",
+        "name": "Google"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-153096",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153096"
+    },
+    {
+      "cve": "CVE-2026-153097",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153097"
+    },
+    {
+      "cve": "CVE-2026-153098",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153098"
+    },
+    {
+      "cve": "CVE-2026-153099",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153099"
+    },
+    {
+      "cve": "CVE-2026-153100",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153100"
+    },
+    {
+      "cve": "CVE-2026-153101",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153101"
+    },
+    {
+      "cve": "CVE-2026-153102",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153102"
+    },
+    {
+      "cve": "CVE-2026-153103",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153103"
+    },
+    {
+      "cve": "CVE-2026-153104",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153104"
+    },
+    {
+      "cve": "CVE-2026-153105",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153105"
+    },
+    {
+      "cve": "CVE-2026-153106",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153106"
+    },
+    {
+      "cve": "CVE-2026-153107",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153107"
+    },
+    {
+      "cve": "CVE-2026-153108",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153108"
+    },
+    {
+      "cve": "CVE-2026-153109",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153109"
+    },
+    {
+      "cve": "CVE-2026-153110",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153110"
+    },
+    {
+      "cve": "CVE-2026-153111",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153111"
+    },
+    {
+      "cve": "CVE-2026-153112",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153112"
+    },
+    {
+      "cve": "CVE-2026-153113",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153113"
+    },
+    {
+      "cve": "CVE-2026-153114",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153114"
+    },
+    {
+      "cve": "CVE-2026-153115",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153115"
+    },
+    {
+      "cve": "CVE-2026-153116",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153116"
+    },
+    {
+      "cve": "CVE-2026-153117",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153117"
+    },
+    {
+      "cve": "CVE-2026-153118",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153118"
+    },
+    {
+      "cve": "CVE-2026-153119",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153119"
+    },
+    {
+      "cve": "CVE-2026-153120",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153120"
+    },
+    {
+      "cve": "CVE-2026-153121",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153121"
+    },
+    {
+      "cve": "CVE-2026-153122",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153122"
+    },
+    {
+      "cve": "CVE-2026-153123",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153123"
+    },
+    {
+      "cve": "CVE-2026-153124",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153124"
+    },
+    {
+      "cve": "CVE-2026-153125",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153125"
+    },
+    {
+      "cve": "CVE-2026-153126",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153126"
+    },
+    {
+      "cve": "CVE-2026-153127",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153127"
+    },
+    {
+      "cve": "CVE-2026-153128",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153128"
+    },
+    {
+      "cve": "CVE-2026-153129",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153129"
+    },
+    {
+      "cve": "CVE-2026-153130",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153130"
+    },
+    {
+      "cve": "CVE-2026-153131",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153131"
+    },
+    {
+      "cve": "CVE-2026-153132",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153132"
+    },
+    {
+      "cve": "CVE-2026-153133",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153133"
+    },
+    {
+      "cve": "CVE-2026-153134",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153134"
+    },
+    {
+      "cve": "CVE-2026-153135",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153135"
+    },
+    {
+      "cve": "CVE-2026-153136",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153136"
+    },
+    {
+      "cve": "CVE-2026-153137",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153137"
+    },
+    {
+      "cve": "CVE-2026-153138",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153138"
+    },
+    {
+      "cve": "CVE-2026-153139",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153139"
+    },
+    {
+      "cve": "CVE-2026-153140",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153140"
+    },
+    {
+      "cve": "CVE-2026-153141",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153141"
+    },
+    {
+      "cve": "CVE-2026-153142",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153142"
+    },
+    {
+      "cve": "CVE-2026-153143",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153143"
+    },
+    {
+      "cve": "CVE-2026-153144",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153144"
+    },
+    {
+      "cve": "CVE-2026-153145",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153145"
+    },
+    {
+      "cve": "CVE-2026-153146",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153146"
+    },
+    {
+      "cve": "CVE-2026-153147",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153147"
+    },
+    {
+      "cve": "CVE-2026-153148",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153148"
+    },
+    {
+      "cve": "CVE-2026-153149",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153149"
+    },
+    {
+      "cve": "CVE-2026-153150",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153150"
+    },
+    {
+      "cve": "CVE-2026-153151",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153151"
+    },
+    {
+      "cve": "CVE-2026-153152",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153152"
+    },
+    {
+      "cve": "CVE-2026-153153",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153153"
+    },
+    {
+      "cve": "CVE-2026-153154",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153154"
+    },
+    {
+      "cve": "CVE-2026-153155",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153155"
+    },
+    {
+      "cve": "CVE-2026-153156",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153156"
+    },
+    {
+      "cve": "CVE-2026-153157",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153157"
+    },
+    {
+      "cve": "CVE-2026-153158",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153158"
+    },
+    {
+      "cve": "CVE-2026-153159",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153159"
+    },
+    {
+      "cve": "CVE-2026-153160",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153160"
+    },
+    {
+      "cve": "CVE-2026-153161",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153161"
+    },
+    {
+      "cve": "CVE-2026-153162",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153162"
+    },
+    {
+      "cve": "CVE-2026-153163",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153163"
+    },
+    {
+      "cve": "CVE-2026-153164",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153164"
+    },
+    {
+      "cve": "CVE-2026-153165",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153165"
+    },
+    {
+      "cve": "CVE-2026-153166",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153166"
+    },
+    {
+      "cve": "CVE-2026-153167",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153167"
+    },
+    {
+      "cve": "CVE-2026-153168",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153168"
+    },
+    {
+      "cve": "CVE-2026-153169",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153169"
+    },
+    {
+      "cve": "CVE-2026-153170",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153170"
+    },
+    {
+      "cve": "CVE-2026-153171",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153171"
+    },
+    {
+      "cve": "CVE-2026-153172",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153172"
+    },
+    {
+      "cve": "CVE-2026-153173",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153173"
+    },
+    {
+      "cve": "CVE-2026-153174",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153174"
+    },
+    {
+      "cve": "CVE-2026-153175",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153175"
+    },
+    {
+      "cve": "CVE-2026-153176",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153176"
+    },
+    {
+      "cve": "CVE-2026-153177",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153177"
+    },
+    {
+      "cve": "CVE-2026-153178",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153178"
+    },
+    {
+      "cve": "CVE-2026-153179",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153179"
+    },
+    {
+      "cve": "CVE-2026-153180",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153180"
+    },
+    {
+      "cve": "CVE-2026-153181",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153181"
+    },
+    {
+      "cve": "CVE-2026-153182",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153182"
+    },
+    {
+      "cve": "CVE-2026-153183",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153183"
+    },
+    {
+      "cve": "CVE-2026-153184",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153184"
+    },
+    {
+      "cve": "CVE-2026-153185",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153185"
+    },
+    {
+      "cve": "CVE-2026-153186",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153186"
+    },
+    {
+      "cve": "CVE-2026-153187",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153187"
+    },
+    {
+      "cve": "CVE-2026-153188",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153188"
+    },
+    {
+      "cve": "CVE-2026-153189",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153189"
+    },
+    {
+      "cve": "CVE-2026-153190",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153190"
+    },
+    {
+      "cve": "CVE-2026-153191",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153191"
+    },
+    {
+      "cve": "CVE-2026-153192",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153192"
+    },
+    {
+      "cve": "CVE-2026-153193",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153193"
+    },
+    {
+      "cve": "CVE-2026-153194",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153194"
+    },
+    {
+      "cve": "CVE-2026-153195",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153195"
+    },
+    {
+      "cve": "CVE-2026-153196",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153196"
+    },
+    {
+      "cve": "CVE-2026-153197",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153197"
+    },
+    {
+      "cve": "CVE-2026-153198",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153198"
+    },
+    {
+      "cve": "CVE-2026-153199",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153199"
+    },
+    {
+      "cve": "CVE-2026-153200",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153200"
+    },
+    {
+      "cve": "CVE-2026-153201",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153201"
+    },
+    {
+      "cve": "CVE-2026-153202",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153202"
+    },
+    {
+      "cve": "CVE-2026-153203",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153203"
+    },
+    {
+      "cve": "CVE-2026-153204",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153204"
+    },
+    {
+      "cve": "CVE-2026-153205",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153205"
+    },
+    {
+      "cve": "CVE-2026-153206",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153206"
+    },
+    {
+      "cve": "CVE-2026-153207",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153207"
+    },
+    {
+      "cve": "CVE-2026-153208",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153208"
+    },
+    {
+      "cve": "CVE-2026-153209",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153209"
+    },
+    {
+      "cve": "CVE-2026-153210",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153210"
+    },
+    {
+      "cve": "CVE-2026-153211",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153211"
+    },
+    {
+      "cve": "CVE-2026-153212",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153212"
+    },
+    {
+      "cve": "CVE-2026-153213",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153213"
+    },
+    {
+      "cve": "CVE-2026-153214",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153214"
+    },
+    {
+      "cve": "CVE-2026-153215",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153215"
+    },
+    {
+      "cve": "CVE-2026-153216",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153216"
+    },
+    {
+      "cve": "CVE-2026-153217",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153217"
+    },
+    {
+      "cve": "CVE-2026-153218",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153218"
+    },
+    {
+      "cve": "CVE-2026-153219",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153219"
+    },
+    {
+      "cve": "CVE-2026-153220",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153220"
+    },
+    {
+      "cve": "CVE-2026-153221",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153221"
+    },
+    {
+      "cve": "CVE-2026-153222",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153222"
+    },
+    {
+      "cve": "CVE-2026-153223",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153223"
+    },
+    {
+      "cve": "CVE-2026-153224",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153224"
+    },
+    {
+      "cve": "CVE-2026-153225",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153225"
+    },
+    {
+      "cve": "CVE-2026-153226",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153226"
+    },
+    {
+      "cve": "CVE-2026-153227",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153227"
+    },
+    {
+      "cve": "CVE-2026-153228",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153228"
+    },
+    {
+      "cve": "CVE-2026-153229",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153229"
+    },
+    {
+      "cve": "CVE-2026-153230",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153230"
+    },
+    {
+      "cve": "CVE-2026-153231",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153231"
+    },
+    {
+      "cve": "CVE-2026-153232",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153232"
+    },
+    {
+      "cve": "CVE-2026-153233",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153233"
+    },
+    {
+      "cve": "CVE-2026-153234",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153234"
+    },
+    {
+      "cve": "CVE-2026-153235",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153235"
+    },
+    {
+      "cve": "CVE-2026-153236",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153236"
+    },
+    {
+      "cve": "CVE-2026-153237",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153237"
+    },
+    {
+      "cve": "CVE-2026-153238",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153238"
+    },
+    {
+      "cve": "CVE-2026-153239",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153239"
+    },
+    {
+      "cve": "CVE-2026-153240",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153240"
+    },
+    {
+      "cve": "CVE-2026-153241",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153241"
+    },
+    {
+      "cve": "CVE-2026-153242",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153242"
+    },
+    {
+      "cve": "CVE-2026-153243",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153243"
+    },
+    {
+      "cve": "CVE-2026-153244",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153244"
+    },
+    {
+      "cve": "CVE-2026-153245",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153245"
+    },
+    {
+      "cve": "CVE-2026-153246",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153246"
+    },
+    {
+      "cve": "CVE-2026-153247",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153247"
+    },
+    {
+      "cve": "CVE-2026-153248",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153248"
+    },
+    {
+      "cve": "CVE-2026-153249",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153249"
+    },
+    {
+      "cve": "CVE-2026-153250",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153250"
+    },
+    {
+      "cve": "CVE-2026-153251",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153251"
+    },
+    {
+      "cve": "CVE-2026-153252",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153252"
+    },
+    {
+      "cve": "CVE-2026-153253",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153253"
+    },
+    {
+      "cve": "CVE-2026-153254",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153254"
+    },
+    {
+      "cve": "CVE-2026-153255",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153255"
+    },
+    {
+      "cve": "CVE-2026-153256",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153256"
+    },
+    {
+      "cve": "CVE-2026-153257",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153257"
+    },
+    {
+      "cve": "CVE-2026-153258",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153258"
+    },
+    {
+      "cve": "CVE-2026-153259",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153259"
+    },
+    {
+      "cve": "CVE-2026-153260",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153260"
+    },
+    {
+      "cve": "CVE-2026-153261",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153261"
+    },
+    {
+      "cve": "CVE-2026-153262",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153262"
+    },
+    {
+      "cve": "CVE-2026-153263",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153263"
+    },
+    {
+      "cve": "CVE-2026-153264",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153264"
+    },
+    {
+      "cve": "CVE-2026-153265",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153265"
+    },
+    {
+      "cve": "CVE-2026-153266",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153266"
+    },
+    {
+      "cve": "CVE-2026-153267",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153267"
+    },
+    {
+      "cve": "CVE-2026-153268",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153268"
+    },
+    {
+      "cve": "CVE-2026-153269",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153269"
+    },
+    {
+      "cve": "CVE-2026-153270",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153270"
+    },
+    {
+      "cve": "CVE-2026-153271",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153271"
+    },
+    {
+      "cve": "CVE-2026-153272",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153272"
+    },
+    {
+      "cve": "CVE-2026-153273",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153273"
+    },
+    {
+      "cve": "CVE-2026-153274",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153274"
+    },
+    {
+      "cve": "CVE-2026-153275",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153275"
+    },
+    {
+      "cve": "CVE-2026-153276",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153276"
+    },
+    {
+      "cve": "CVE-2026-153277",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153277"
+    },
+    {
+      "cve": "CVE-2026-153278",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153278"
+    },
+    {
+      "cve": "CVE-2026-153279",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153279"
+    },
+    {
+      "cve": "CVE-2026-153280",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153280"
+    },
+    {
+      "cve": "CVE-2026-153281",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153281"
+    },
+    {
+      "cve": "CVE-2026-153282",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153282"
+    },
+    {
+      "cve": "CVE-2026-153283",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153283"
+    },
+    {
+      "cve": "CVE-2026-153284",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153284"
+    },
+    {
+      "cve": "CVE-2026-153285",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153285"
+    },
+    {
+      "cve": "CVE-2026-153286",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153286"
+    },
+    {
+      "cve": "CVE-2026-153287",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153287"
+    },
+    {
+      "cve": "CVE-2026-153288",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153288"
+    },
+    {
+      "cve": "CVE-2026-153289",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153289"
+    },
+    {
+      "cve": "CVE-2026-153290",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153290"
+    },
+    {
+      "cve": "CVE-2026-153291",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153291"
+    },
+    {
+      "cve": "CVE-2026-153292",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153292"
+    },
+    {
+      "cve": "CVE-2026-153293",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153293"
+    },
+    {
+      "cve": "CVE-2026-153294",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153294"
+    },
+    {
+      "cve": "CVE-2026-153295",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153295"
+    },
+    {
+      "cve": "CVE-2026-153296",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153296"
+    },
+    {
+      "cve": "CVE-2026-153297",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153297"
+    },
+    {
+      "cve": "CVE-2026-153298",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153298"
+    },
+    {
+      "cve": "CVE-2026-153299",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153299"
+    },
+    {
+      "cve": "CVE-2026-153300",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153300"
+    },
+    {
+      "cve": "CVE-2026-153301",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153301"
+    },
+    {
+      "cve": "CVE-2026-153302",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153302"
+    },
+    {
+      "cve": "CVE-2026-153303",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153303"
+    },
+    {
+      "cve": "CVE-2026-153304",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153304"
+    },
+    {
+      "cve": "CVE-2026-153305",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153305"
+    },
+    {
+      "cve": "CVE-2026-153306",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153306"
+    },
+    {
+      "cve": "CVE-2026-153307",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153307"
+    },
+    {
+      "cve": "CVE-2026-153308",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153308"
+    },
+    {
+      "cve": "CVE-2026-153309",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153309"
+    },
+    {
+      "cve": "CVE-2026-153310",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153310"
+    },
+    {
+      "cve": "CVE-2026-153311",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153311"
+    },
+    {
+      "cve": "CVE-2026-153312",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153312"
+    },
+    {
+      "cve": "CVE-2026-153313",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153313"
+    },
+    {
+      "cve": "CVE-2026-153314",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153314"
+    },
+    {
+      "cve": "CVE-2026-153315",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153315"
+    },
+    {
+      "cve": "CVE-2026-153316",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153316"
+    },
+    {
+      "cve": "CVE-2026-153317",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153317"
+    },
+    {
+      "cve": "CVE-2026-153318",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153318"
+    },
+    {
+      "cve": "CVE-2026-153319",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153319"
+    },
+    {
+      "cve": "CVE-2026-153320",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153320"
+    },
+    {
+      "cve": "CVE-2026-153321",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153321"
+    },
+    {
+      "cve": "CVE-2026-153322",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153322"
+    },
+    {
+      "cve": "CVE-2026-153323",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153323"
+    },
+    {
+      "cve": "CVE-2026-153324",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153324"
+    },
+    {
+      "cve": "CVE-2026-153325",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153325"
+    },
+    {
+      "cve": "CVE-2026-153326",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153326"
+    },
+    {
+      "cve": "CVE-2026-153327",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153327"
+    },
+    {
+      "cve": "CVE-2026-153328",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153328"
+    },
+    {
+      "cve": "CVE-2026-153329",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153329"
+    },
+    {
+      "cve": "CVE-2026-153330",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153330"
+    },
+    {
+      "cve": "CVE-2026-153331",
+      "product_status": {
+        "known_affected": [
+          "T065301",
+          "T065300",
+          "T065302"
+        ]
+      },
+      "release_date": "2026-12-15T23:00:00.000+00:00",
+      "title": "CVE-2026-153331"
+    }
+  ]
+}
