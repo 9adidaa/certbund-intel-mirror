@@ -52,8 +52,13 @@
       },
       {
         "category": "external",
-        "summary": "SUSE Security Update SUSE-SU-2022:1929-1 vom 2022-06-02",
-        "url": "https://lists.suse.com/pipermail/sle-security-updates/2022-June/011230.html"
+        "summary": "Redis Release Notes vom 2022-04-27",
+        "url": "https://github.com/redis/redis/releases/tag/6.2.7"
+      },
+      {
+        "category": "external",
+        "summary": "Redis Release Notes vom 2022-04-27",
+        "url": "https://github.com/redis/redis/releases/tag/7.0.0"
       },
       {
         "category": "external",
@@ -62,13 +67,8 @@
       },
       {
         "category": "external",
-        "summary": "Redis Release Notes vom 2022-04-27",
-        "url": "https://github.com/redis/redis/releases/tag/6.2.7"
-      },
-      {
-        "category": "external",
-        "summary": "Redis Release Notes vom 2022-04-27",
-        "url": "https://github.com/redis/redis/releases/tag/7.0.0"
+        "summary": "SUSE Security Update SUSE-SU-2022:1929-1 vom 2022-06-02",
+        "url": "https://lists.suse.com/pipermail/sle-security-updates/2022-June/011230.html"
       },
       {
         "category": "external",
@@ -114,17 +114,22 @@
         "category": "external",
         "summary": "IBM Security Bulletin 7174015 vom 2024-10-24",
         "url": "https://www.ibm.com/support/pages/node/7174015"
+      },
+      {
+        "category": "external",
+        "summary": "Ubuntu Security Notice USN-9828-1 vom 2026-12-16",
+        "url": "https://ubuntu.com/security/notices/USN-9828-1"
       }
     ],
     "source_lang": "en-US",
     "title": "Redis: Mehrere Schwachstellen ermöglichen Ausführen von beliebigem Programmcode mit Administratorrechten",
     "tracking": {
-      "current_release_date": "2024-10-24T22:00:00.000+00:00",
+      "current_release_date": "2026-12-16T23:00:00.000+00:00",
       "generator": {
-        "date": "2024-10-25T08:08:57.755+00:00",
+        "date": "2026-12-17T12:10:50.255+00:00",
         "engine": {
           "name": "BSI-WID",
-          "version": "1.3.8"
+          "version": "1.7.0"
         }
       },
       "id": "WID-SEC-W-2022-0070",
@@ -199,10 +204,15 @@
           "date": "2024-10-24T22:00:00.000+00:00",
           "number": "14",
           "summary": "Neue Updates von IBM aufgenommen"
+        },
+        {
+          "date": "2026-12-16T23:00:00.000+00:00",
+          "number": "15",
+          "summary": "Neue Updates von Ubuntu aufgenommen"
         }
       ],
       "status": "final",
-      "version": "14"
+      "version": "15"
     }
   },
   "product_tree": {
@@ -381,24 +391,36 @@
         ],
         "category": "vendor",
         "name": "SUSE"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Ubuntu Linux",
+            "product": {
+              "name": "Ubuntu Linux",
+              "product_id": "T055947",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:canonical:ubuntu_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Ubuntu"
       }
     ]
   },
   "vulnerabilities": [
     {
       "cve": "CVE-2022-24735",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Redis. Ein Fehler in der Lua-Script Umgebung ermöglicht ein Ausführen von Skripten mit den Berechtigungen eines anderen Benutzers. Ein entfernter, authentisier Angreifer kann diese Schwachstelle ausnutzen, um beliebigen Programmcode mit Administratorrechten auszuführen."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "T022998",
           "T002207",
           "67646",
           "T023657",
+          "T055947",
           "T022997",
           "T023574",
           "398363",
@@ -411,18 +433,13 @@
     },
     {
       "cve": "CVE-2022-24736",
-      "notes": [
-        {
-          "category": "description",
-          "text": "Es existiert eine Schwachstelle in Redis. Ein speziell gestaltetes Lua-Script kann genutzt werden, um eine NULL-Zeiger-Derefenzierung durchzuführen. Ein entferner, authentisierter Angreifer kann diese Schwachstelle ausnutzen, um einen Denial of Service Zustand herbeizuführen."
-        }
-      ],
       "product_status": {
         "known_affected": [
           "T022998",
           "T002207",
           "67646",
           "T023657",
+          "T055947",
           "T022997",
           "T023574",
           "398363",
