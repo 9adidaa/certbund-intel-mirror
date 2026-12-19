@@ -1,0 +1,539 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "kritisch"
+    },
+    "category": "csaf_base",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "de-DE",
+    "notes": [
+      {
+        "category": "legal_disclaimer",
+        "text": "Das BSI ist als Anbieter für die eigenen, zur Nutzung bereitgestellten Inhalte nach den allgemeinen Gesetzen verantwortlich. Nutzerinnen und Nutzer sind jedoch dafür verantwortlich, die Verwendung und/oder die Umsetzung der mit den Inhalten bereitgestellten Informationen sorgfältig im Einzelfall zu prüfen."
+      },
+      {
+        "category": "description",
+        "text": "Das Apple iOS (vormals iPhone OS) ist das Betriebssystem für das von Apple entwickelte Smartphone iPhone, iPad und iPod Touch.\r\nDas Apple iPadOS ist das Betriebssystem für das von Apple entwickelte iPad.",
+        "title": "Produktbeschreibung"
+      },
+      {
+        "category": "summary",
+        "text": "Ein entfernter, anonymer, authentisierter, physischer oder lokaler Angreifer kann mehrere Schwachstellen in Apple iOS und Apple iPadOS ausnutzen, um seine Privilegien zu erweitern, beliebigen Code auszuführen, Sicherheitsmaßnahmen zu umgehen, einen Denial-of-Service-Zustand herbeizuführen, vertrauliche Informationen offenzulegen und im schlimmsten Fall das System zu kompromittieren.",
+        "title": "Angriff"
+      },
+      {
+        "category": "general",
+        "text": "- iPhoneOS",
+        "title": "Betroffene Betriebssysteme"
+      }
+    ],
+    "publisher": {
+      "category": "other",
+      "contact_details": "csaf-provider@cert-bund.de",
+      "name": "Bundesamt für Sicherheit in der Informationstechnik",
+      "namespace": "https://www.bsi.bund.de"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "WID-SEC-W-2022-0339 - CSAF Version",
+        "url": "https://wid.cert-bund.de/.well-known/csaf/white/2022/wid-sec-w-2022-0339.json"
+      },
+      {
+        "category": "self",
+        "summary": "WID-SEC-2022-0339 - Portal Version",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0339"
+      },
+      {
+        "category": "external",
+        "summary": "Apple Security Advisory vom 2022-05-16",
+        "url": "https://support.apple.com/en-us/HT213258"
+      },
+      {
+        "category": "external",
+        "summary": "PoC CVE-2022-26757 vom 2022-06-16",
+        "url": "https://halo-michael.github.io/appstore/en_US/"
+      },
+      {
+        "category": "external",
+        "summary": "CISA Known Exploited Vulnerabilities Catalog vom 2026-12-16",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771"
+      }
+    ],
+    "source_lang": "en-US",
+    "title": "Apple iOS: Mehrere Schwachstellen",
+    "tracking": {
+      "current_release_date": "2026-12-16T23:00:00.000+00:00",
+      "generator": {
+        "date": "2026-12-17T09:45:51.376+00:00",
+        "engine": {
+          "name": "BSI-WID",
+          "version": "1.7.0"
+        }
+      },
+      "id": "WID-SEC-W-2022-0339",
+      "initial_release_date": "2022-05-16T22:00:00.000+00:00",
+      "revision_history": [
+        {
+          "date": "2022-05-16T22:00:00.000+00:00",
+          "number": "1",
+          "summary": "Initiale Fassung"
+        },
+        {
+          "date": "2022-06-16T22:00:00.000+00:00",
+          "number": "2",
+          "summary": "PoC für CVE-2022-26757 aufgenommen"
+        },
+        {
+          "date": "2026-12-16T23:00:00.000+00:00",
+          "number": "3",
+          "summary": "CVE-2022-26771 wird ausgenutzt"
+        }
+      ],
+      "status": "final",
+      "version": "3"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<15.5",
+                "product": {
+                  "name": "Apple iOS <15.5",
+                  "product_id": "T023233"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "15.5",
+                "product": {
+                  "name": "Apple iOS 15.5",
+                  "product_id": "T023233-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/o:apple:iphone_os:15.5"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "iOS"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<15.5",
+                "product": {
+                  "name": "Apple iPadOS <15.5",
+                  "product_id": "T023234"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "15.5",
+                "product": {
+                  "name": "Apple iPadOS 15.5",
+                  "product_id": "T023234-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/o:apple:ipados:15.5"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "iPadOS"
+          }
+        ],
+        "category": "vendor",
+        "name": "Apple"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2015-4142",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2015-4142"
+    },
+    {
+      "cve": "CVE-2022-22673",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-22673"
+    },
+    {
+      "cve": "CVE-2022-22677",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-22677"
+    },
+    {
+      "cve": "CVE-2022-23308",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-23308"
+    },
+    {
+      "cve": "CVE-2022-26700",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26700"
+    },
+    {
+      "cve": "CVE-2022-26701",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26701"
+    },
+    {
+      "cve": "CVE-2022-26702",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26702"
+    },
+    {
+      "cve": "CVE-2022-26703",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26703"
+    },
+    {
+      "cve": "CVE-2022-26706",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26706"
+    },
+    {
+      "cve": "CVE-2022-26709",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26709"
+    },
+    {
+      "cve": "CVE-2022-26710",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26710"
+    },
+    {
+      "cve": "CVE-2022-26711",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26711"
+    },
+    {
+      "cve": "CVE-2022-26714",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26714"
+    },
+    {
+      "cve": "CVE-2022-26716",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26716"
+    },
+    {
+      "cve": "CVE-2022-26717",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26717"
+    },
+    {
+      "cve": "CVE-2022-26719",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26719"
+    },
+    {
+      "cve": "CVE-2022-26731",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26731"
+    },
+    {
+      "cve": "CVE-2022-26736",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26736"
+    },
+    {
+      "cve": "CVE-2022-26737",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26737"
+    },
+    {
+      "cve": "CVE-2022-26738",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26738"
+    },
+    {
+      "cve": "CVE-2022-26739",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26739"
+    },
+    {
+      "cve": "CVE-2022-26740",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26740"
+    },
+    {
+      "cve": "CVE-2022-26744",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26744"
+    },
+    {
+      "cve": "CVE-2022-26745",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26745"
+    },
+    {
+      "cve": "CVE-2022-26751",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26751"
+    },
+    {
+      "cve": "CVE-2022-26757",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26757"
+    },
+    {
+      "cve": "CVE-2022-26760",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26760"
+    },
+    {
+      "cve": "CVE-2022-26762",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26762"
+    },
+    {
+      "cve": "CVE-2022-26763",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26763"
+    },
+    {
+      "cve": "CVE-2022-26764",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26764"
+    },
+    {
+      "cve": "CVE-2022-26765",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26765"
+    },
+    {
+      "cve": "CVE-2022-26766",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26766"
+    },
+    {
+      "cve": "CVE-2022-26768",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26768"
+    },
+    {
+      "cve": "CVE-2022-26771",
+      "product_status": {
+        "known_affected": [
+          "T023233",
+          "T023234"
+        ]
+      },
+      "release_date": "2022-05-16T22:00:00.000+00:00",
+      "title": "CVE-2022-26771"
+    }
+  ]
+}
