@@ -59,14 +59,39 @@
         "category": "external",
         "summary": "PoC CVE-2026-143945 vom 2026-12-17",
         "url": "https://github.com/badrelhouari/cve-2026-143945"
+      },
+      {
+        "category": "external",
+        "summary": "Google Cloud Platform Security Bulletin GCP-2026-101 vom 2026-12-21",
+        "url": "https://docs.cloud.google.com/support/bulletins#gcp-2026-101"
+      },
+      {
+        "category": "external",
+        "summary": "Red Hat Security Advisory RHSA-2026:120563 vom 2026-12-21",
+        "url": "https://access.redhat.com/errata/RHSA-2026:120563"
+      },
+      {
+        "category": "external",
+        "summary": "Rocky Linux Security Advisory RLSA-2026:120563 vom 2026-12-22",
+        "url": "https://errata.build.resf.org/RLSA-2026:120563"
+      },
+      {
+        "category": "external",
+        "summary": "BlueSpice Security Advisory vom 2026-12-22",
+        "url": "https://wiki.bluespice.com/wiki/Security:Security_Advisories/BSSA-2026-12"
+      },
+      {
+        "category": "external",
+        "summary": "BlueSpice Security Advisory BSSA-2026-12 vom 2026-12-21",
+        "url": "https://en.wiki.bluespice.com/wiki/Security:Security_Advisories/BSSA-2026-12"
       }
     ],
     "source_lang": "en-US",
     "title": "Node.js: Schwachstelle ermöglicht Codeausführung",
     "tracking": {
-      "current_release_date": "2026-12-17T23:00:00.000+00:00",
+      "current_release_date": "2026-12-21T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-12-18T11:40:51.194+00:00",
+        "date": "2026-12-22T10:56:16.953+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -79,14 +104,53 @@
           "date": "2026-12-17T23:00:00.000+00:00",
           "number": "1",
           "summary": "Initiale Fassung"
+        },
+        {
+          "date": "2026-12-21T23:00:00.000+00:00",
+          "number": "2",
+          "summary": "Neue Updates von Google, Red Hat und Rocky Enterprise Software Foundation aufgenommen"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Google Cloud Platform",
+            "product": {
+              "name": "Google Cloud Platform",
+              "product_id": "393401",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:google:cloud_platform:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Google"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Hallo Welt! BlueSpice",
+            "product": {
+              "name": "Hallo Welt! BlueSpice",
+              "product_id": "T065692",
+              "product_identification_helper": {
+                "cpe": "cpe:/a:hallowelt:bluespice:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Hallo Welt!"
+      },
       {
         "branches": [
           {
@@ -117,6 +181,40 @@
         ],
         "category": "vendor",
         "name": "Open Source"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "RESF Rocky Linux",
+            "product": {
+              "name": "RESF Rocky Linux",
+              "product_id": "T054581",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:resf:rocky_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "RESF"
+      },
+      {
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Red Hat Enterprise Linux",
+            "product": {
+              "name": "Red Hat Enterprise Linux",
+              "product_id": "67646",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:redhat:enterprise_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Red Hat"
       }
     ]
   },
@@ -125,6 +223,10 @@
       "cve": "CVE-2026-143945",
       "product_status": {
         "known_affected": [
+          "T065692",
+          "T054581",
+          "67646",
+          "393401",
           "T065455"
         ]
       },
