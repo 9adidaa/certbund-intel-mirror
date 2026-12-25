@@ -24,7 +24,7 @@
       },
       {
         "category": "summary",
-        "text": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Zustand herbeizuführen.",
+        "text": "Ein entfernter, anonymer Angreifer kann mehrere Schwachstellen in HAProxy ausnutzen, um einen Denial of Service Zustand herbeizuführen und um Informationen offenzulegen.",
         "title": "Angriff"
       },
       {
@@ -79,14 +79,24 @@
         "category": "external",
         "summary": "EUVD-2026-165460 vom 2026-12-22",
         "url": "https://euvd.enisa.europa.eu/enisa/EUVD-2026-165460"
+      },
+      {
+        "category": "external",
+        "summary": "HAproxy December 2026 - CVE Security Bulletin 2 vom 2026-12-23",
+        "url": "https://www.haproxy.com/blog/december-2026-cve-security-bulletin-2"
+      },
+      {
+        "category": "external",
+        "summary": "Debian Security Advisory DSA-6732 vom 2026-12-24",
+        "url": "https://lists.debian.org/debian-security-announce/2026/msg00656.html?pow_referer=https%3A%2F%2Fdcert-backend.cdc.telekom.de%2F"
       }
     ],
     "source_lang": "en-US",
-    "title": "HAProxy : Mehrere Schwachstellen ermöglichen Denial of Service",
+    "title": "HAProxy : Mehrere Schwachstellen",
     "tracking": {
-      "current_release_date": "2026-12-22T23:00:00.000+00:00",
+      "current_release_date": "2026-12-23T23:00:00.000+00:00",
       "generator": {
-        "date": "2026-12-23T11:45:47.125+00:00",
+        "date": "2026-12-24T12:05:51.787+00:00",
         "engine": {
           "name": "BSI-WID",
           "version": "1.7.0"
@@ -99,16 +109,101 @@
           "date": "2026-12-22T23:00:00.000+00:00",
           "number": "1",
           "summary": "Initiale Fassung"
+        },
+        {
+          "date": "2026-12-23T23:00:00.000+00:00",
+          "number": "2",
+          "summary": "Updates von HAProxy und CVE-2026-158615 ergänzt"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
     "branches": [
       {
         "branches": [
+          {
+            "category": "product_name",
+            "name": "Debian Linux",
+            "product": {
+              "name": "Debian Linux",
+              "product_id": "2951",
+              "product_identification_helper": {
+                "cpe": "cpe:/o:debian:debian_linux:-"
+              }
+            }
+          }
+        ],
+        "category": "vendor",
+        "name": "Debian"
+      },
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<18.5.7",
+                "product": {
+                  "name": "HAProxy ALOHA <18.5.7",
+                  "product_id": "T065809"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "18.5.7",
+                "product": {
+                  "name": "HAProxy ALOHA 18.5.7",
+                  "product_id": "T065809-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/h:haproxy:aloha:18.5.7"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<18.0.22",
+                "product": {
+                  "name": "HAProxy ALOHA <18.0.22",
+                  "product_id": "T065887"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "18.0.22",
+                "product": {
+                  "name": "HAProxy ALOHA 18.0.22",
+                  "product_id": "T065887-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/h:haproxy:aloha:18.0.22"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<17.5.43",
+                "product": {
+                  "name": "HAProxy ALOHA <17.5.43",
+                  "product_id": "T065891"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "17.5.43",
+                "product": {
+                  "name": "HAProxy ALOHA 17.5.43",
+                  "product_id": "T065891-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/h:haproxy:aloha:17.5.43"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "ALOHA"
+          },
           {
             "branches": [
               {
@@ -126,6 +221,139 @@
                   "name": "HAProxy HAProxy <=3.5.1",
                   "product_id": "T065503-fixed"
                 }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<3.5.2",
+                "product": {
+                  "name": "HAProxy HAProxy <3.5.2",
+                  "product_id": "T065808"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "3.5.2",
+                "product": {
+                  "name": "HAProxy HAProxy 3.5.2",
+                  "product_id": "T065808-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:haproxy:haproxy:3.5.2"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<3.4.11",
+                "product": {
+                  "name": "HAProxy HAProxy <3.4.11",
+                  "product_id": "T065884"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "3.4.11",
+                "product": {
+                  "name": "HAProxy HAProxy 3.4.11",
+                  "product_id": "T065884-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:haproxy:haproxy:3.4.11"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<3.3.21",
+                "product": {
+                  "name": "HAProxy HAProxy <3.3.21",
+                  "product_id": "T065885"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "3.3.21",
+                "product": {
+                  "name": "HAProxy HAProxy 3.3.21",
+                  "product_id": "T065885-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:haproxy:haproxy:3.3.21"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<3.2.31",
+                "product": {
+                  "name": "HAProxy HAProxy <3.2.31",
+                  "product_id": "T065886"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "3.2.31",
+                "product": {
+                  "name": "HAProxy HAProxy 3.2.31",
+                  "product_id": "T065886-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:haproxy:haproxy:3.2.31"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "Enterprise <3.2r1-lb-1.0.0-380.1676",
+                "product": {
+                  "name": "HAProxy HAProxy Enterprise <3.2r1-lb-1.0.0-380.1676",
+                  "product_id": "T065888"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "Enterprise 3.2r1-lb-1.0.0-380.1676",
+                "product": {
+                  "name": "HAProxy HAProxy Enterprise 3.2r1-lb-1.0.0-380.1676",
+                  "product_id": "T065888-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:haproxy:haproxy:3.2r1-lb-1.0.0-380.1676::enterprise"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "Enterprise <3.3r1-lb-1.0.0-379.1473",
+                "product": {
+                  "name": "HAProxy HAProxy Enterprise <3.3r1-lb-1.0.0-379.1473",
+                  "product_id": "T065889"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "Enterprise 3.3r1-lb-1.0.0-379.1473",
+                "product": {
+                  "name": "HAProxy HAProxy Enterprise 3.3r1-lb-1.0.0-379.1473",
+                  "product_id": "T065889-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:haproxy:haproxy:3.3r1-lb-1.0.0-379.1473::enterprise"
+                  }
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "Enterprise <3.4r1-lb-1.0.0-383.1042",
+                "product": {
+                  "name": "HAProxy HAProxy Enterprise <3.4r1-lb-1.0.0-383.1042",
+                  "product_id": "T065890"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "Enterprise 3.4r1-lb-1.0.0-383.1042",
+                "product": {
+                  "name": "HAProxy HAProxy Enterprise 3.4r1-lb-1.0.0-383.1042",
+                  "product_id": "T065890-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:haproxy:haproxy:3.4r1-lb-1.0.0-383.1042::enterprise"
+                  }
+                }
               }
             ],
             "category": "product_name",
@@ -141,6 +369,19 @@
     {
       "cve": "CVE-2026-158572",
       "product_status": {
+        "known_affected": [
+          "T065808",
+          "T065891",
+          "T065890",
+          "T065809",
+          "2951",
+          "T065888",
+          "T065887",
+          "T065889",
+          "T065884",
+          "T065886",
+          "T065885"
+        ],
         "last_affected": [
           "T065503"
         ]
@@ -151,6 +392,19 @@
     {
       "cve": "CVE-2026-158573",
       "product_status": {
+        "known_affected": [
+          "T065808",
+          "T065891",
+          "T065890",
+          "T065809",
+          "2951",
+          "T065888",
+          "T065887",
+          "T065889",
+          "T065884",
+          "T065886",
+          "T065885"
+        ],
         "last_affected": [
           "T065503"
         ]
@@ -161,12 +415,48 @@
     {
       "cve": "CVE-2026-158614",
       "product_status": {
+        "known_affected": [
+          "T065808",
+          "T065891",
+          "T065890",
+          "T065809",
+          "2951",
+          "T065888",
+          "T065887",
+          "T065889",
+          "T065884",
+          "T065886",
+          "T065885"
+        ],
         "last_affected": [
           "T065503"
         ]
       },
       "release_date": "2026-12-22T23:00:00.000+00:00",
       "title": "CVE-2026-158614"
+    },
+    {
+      "cve": "CVE-2026-158615",
+      "product_status": {
+        "known_affected": [
+          "T065808",
+          "T065891",
+          "T065890",
+          "T065809",
+          "2951",
+          "T065888",
+          "T065887",
+          "T065889",
+          "T065884",
+          "T065886",
+          "T065885"
+        ],
+        "last_affected": [
+          "T065503"
+        ]
+      },
+      "release_date": "2026-12-23T23:00:00.000+00:00",
+      "title": "CVE-2026-158615"
     }
   ]
 }
