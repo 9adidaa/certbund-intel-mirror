@@ -1,0 +1,186 @@
+{
+  "document": {
+    "aggregate_severity": {
+      "text": "mittel"
+    },
+    "category": "csaf_base",
+    "csaf_version": "2.0",
+    "distribution": {
+      "tlp": {
+        "label": "WHITE",
+        "url": "https://www.first.org/tlp/"
+      }
+    },
+    "lang": "de-DE",
+    "notes": [
+      {
+        "category": "legal_disclaimer",
+        "text": "Das BSI ist als Anbieter für die eigenen, zur Nutzung bereitgestellten Inhalte nach den allgemeinen Gesetzen verantwortlich. Nutzerinnen und Nutzer sind jedoch dafür verantwortlich, die Verwendung und/oder die Umsetzung der mit den Inhalten bereitgestellten Informationen sorgfältig im Einzelfall zu prüfen."
+      },
+      {
+        "category": "description",
+        "text": "wpa_supplicant ist eine freie Software Implementation eines IEEE 802.11i \"supplicant\" für Linux, FreeBSD, NetBSD und Microsoft Windows. wpa_supplicant unterstützt \"WPA-Personal\" (WPA-PSK, WPA2-PSK), \"WPA-Enterprise\" (WPA mit EAP z. B. mit einem RADIUS Authentisierungs-Server) und andere Wireless LAN Sicherheitsprotokolle.\r\nHostapd (Host Access Point Daemon) ist eine Software, mit der eine Netzwerkkarte als Access Point und Authentifizierungsserver fungieren kann.",
+        "title": "Produktbeschreibung"
+      },
+      {
+        "category": "summary",
+        "text": "Ein Angreifer aus einem angrenzenden Netzwerk kann eine Schwachstelle in wpa_supplicant und hostapd ausnutzen, um Anmeldedaten offenzulegen, wodurch er sich als der betroffene Benutzer anmelden kann.",
+        "title": "Angriff"
+      },
+      {
+        "category": "general",
+        "text": "- Sonstiges\n- UNIX",
+        "title": "Betroffene Betriebssysteme"
+      }
+    ],
+    "publisher": {
+      "category": "other",
+      "contact_details": "csaf-provider@cert-bund.de",
+      "name": "Bundesamt für Sicherheit in der Informationstechnik",
+      "namespace": "https://www.bsi.bund.de"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "WID-SEC-W-2026-5564 - CSAF Version",
+        "url": "https://wid.cert-bund.de/.well-known/csaf/white/2026/wid-sec-w-2026-5564.json"
+      },
+      {
+        "category": "self",
+        "summary": "WID-SEC-2026-5564 - Portal Version",
+        "url": "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5564"
+      },
+      {
+        "category": "external",
+        "summary": "GitHub Security Advisory GHSA-M3P4-H7RG-VF3J vom 2026-12-27",
+        "url": "https://github.com/advisories/GHSA-M3P4-H7RG-VF3J"
+      },
+      {
+        "category": "external",
+        "summary": "Commit e211c783d2ea3fe06af1afc978db088da8d6f136 vom 2026-12-27",
+        "url": "https://git.w1.fi/cgit/hostap/commit/?id=e211c783d2ea3fe06af1afc978db088da8d6f136"
+      },
+      {
+        "category": "external",
+        "summary": "Commit 7edd350d3d9e2000945053232825e2c15800c065 vom 2026-12-27",
+        "url": "https://git.w1.fi/cgit/hostap/commit/?id=7edd350d3d9e2000945053232825e2c15800c065"
+      },
+      {
+        "category": "external",
+        "summary": "EUVD-2026-168228 vom 2026-12-27",
+        "url": "https://euvd.enisa.europa.eu/enisa/EUVD-2026-168228"
+      }
+    ],
+    "source_lang": "en-US",
+    "title": "wpa_supplicant und hostapd: Schwachstelle ermöglicht Offenlegung von Informationen",
+    "tracking": {
+      "current_release_date": "2026-12-27T23:00:00.000+00:00",
+      "generator": {
+        "date": "2026-12-28T12:30:49.246+00:00",
+        "engine": {
+          "name": "BSI-WID",
+          "version": "1.7.0"
+        }
+      },
+      "id": "WID-SEC-W-2026-5564",
+      "initial_release_date": "2026-12-27T23:00:00.000+00:00",
+      "revision_history": [
+        {
+          "date": "2026-12-27T23:00:00.000+00:00",
+          "number": "1",
+          "summary": "Initiale Fassung"
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<commit 7edd350",
+                "product": {
+                  "name": "Open Source hostapd <commit 7edd350",
+                  "product_id": "T066025"
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "commit 7edd350",
+                "product": {
+                  "name": "Open Source hostapd commit 7edd350",
+                  "product_id": "T066025-fixed",
+                  "product_identification_helper": {
+                    "cpe": "cpe:/a:w1.f1:hostapd:commit_7edd350"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "hostapd"
+          },
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "<=2.11",
+                "product": {
+                  "name": "Open Source wpa_supplicant <=2.11",
+                  "product_id": "T066023"
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "<=2.11",
+                "product": {
+                  "name": "Open Source wpa_supplicant <=2.11",
+                  "product_id": "T066023-fixed"
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": ">=2.9",
+                "product": {
+                  "name": "Open Source wpa_supplicant >=2.9",
+                  "product_id": "T066024"
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": ">=2.9",
+                "product": {
+                  "name": "Open Source wpa_supplicant >=2.9",
+                  "product_id": "T066024-fixed"
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "wpa_supplicant"
+          }
+        ],
+        "category": "vendor",
+        "name": "Open Source"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-160609",
+      "product_status": {
+        "known_affected": [
+          "T066025"
+        ],
+        "last_affected": [
+          "T066023"
+        ]
+      },
+      "release_date": "2026-12-27T23:00:00.000+00:00",
+      "title": "CVE-2026-160609"
+    }
+  ]
+}
